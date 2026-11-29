@@ -552,6 +552,7 @@ Where you see what your agents do and step in.
 - **[litellm-agent-control-plane](https://github.com/LiteLLM-Labs/litellm-agent-control-plane)** `★ 1.3k` · Single control plane to call agents such as OpenCode, Hermes, Cursor Agents API and DeepAgents.
 - **[MeisnerDan/mission-control](https://github.com/MeisnerDan/mission-control)** `★ 979` · Open-source task management and command center for delegating work to AI agents.
 - **[opendash](https://github.com/davidondrej/opendash)** `★ 22` · Team dashboard for shared files where AI agents connect via skills to pull, push and collaborate.
+- **[aai-labs/agent-barn](https://github.com/aai-labs/agent-barn)** · Open-source (Apache-2.0) control plane for AI agents. Your team talks to agents in Slack, Teams, Telegram, Discord or email, agents work across Jira, GitHub, Confluence and more, and every conversation, tool call, log and cost is recorded. Runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster, deployed with Helm.
 
 ### Cowork desktops
 
