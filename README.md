@@ -97,18 +97,20 @@ No time for 474 repos? Start with these 4, one per role. Add the rest when you f
 
 ## Contents
 
-- [Personal agents](#personal-agents) · 106<br><sub>[Always-on assistants](#always-on-assistants) · [Cowork agents](#cowork-agents) · [Grok Bot and single-agent bots](#grok-bot-and-single-agent-bots) · [Companions and characters](#companions-and-characters) · [Voice assistants](#voice-assistants)</sub>
-- [OpenClaw](#openclaw) · 48<br><sub>[Core, forks and deployments](#core-forks-and-deployments) · [Plugins, skills and workflows](#plugins-skills-and-workflows) · [Dashboards and clients](#dashboards-and-clients) · [Use cases and guides](#use-cases-and-guides)</sub>
-- [Hermes Agent](#hermes-agent) · 45<br><sub>[Core and official plugins](#core-and-official-plugins) · [Clients and control rooms](#clients-and-control-rooms) · [Extensions, recipes and guides](#extensions-recipes-and-guides)</sub>
-- [DeepSeek Harness](#deepseek-harness) · 94<br><sub>[Core, clients and markets](#core-clients-and-markets) · [Functional plugins](#functional-plugins) · [Skins, pets and fun](#skins-pets-and-fun)</sub>
-- [Agent and company OS](#agent-and-company-os) · 59<br><sub>[Agent operating systems](#agent-operating-systems) · [Company OS and Paperclip](#company-os-and-paperclip) · [AI employees and advisors](#ai-employees-and-advisors)</sub>
-- [Cockpits and control planes](#cockpits-and-control-planes) · 41<br><sub>[Mission control](#mission-control) · [Cowork desktops](#cowork-desktops) · [Remote bridges](#remote-bridges) · [Offices, pets and status lights](#offices-pets-and-status-lights)</sub>
-- [Chat clients and add-ons](#chat-clients-and-add-ons) · 41<br><sub>[Self-hosted chat UIs](#self-hosted-chat-uis) · [Desktop and mobile clients](#desktop-and-mobile-clients) · [Browser and app add-ons](#browser-and-app-add-ons) · [Messenger chatbots](#messenger-chatbots)</sub>
-- [Home, body and devices](#home-body-and-devices) · 40<br><sub>[AI in the smart home](#ai-in-the-smart-home) · [Wearables, glasses and health](#wearables-glasses-and-health) · [Desk companions and gadgets](#desk-companions-and-gadgets) · [Robots and physical AI](#robots-and-physical-ai)</sub>
+- [Personal agents](#personal-agents) · 106 · AI OS 5/5<br><sub>[Always-on assistants](#always-on-assistants) · [Cowork agents](#cowork-agents) · [Grok Bot and single-agent bots](#grok-bot-and-single-agent-bots) · [Companions and characters](#companions-and-characters) · [Voice assistants](#voice-assistants)</sub>
+- [OpenClaw](#openclaw) · 48 · AI OS 4/5<br><sub>[Core, forks and deployments](#core-forks-and-deployments) · [Plugins, skills and workflows](#plugins-skills-and-workflows) · [Dashboards and clients](#dashboards-and-clients) · [Use cases and guides](#use-cases-and-guides)</sub>
+- [Hermes Agent](#hermes-agent) · 45 · AI OS 5/5<br><sub>[Core and official plugins](#core-and-official-plugins) · [Clients and control rooms](#clients-and-control-rooms) · [Extensions, recipes and guides](#extensions-recipes-and-guides)</sub>
+- [DeepSeek Harness](#deepseek-harness) · 94 · AI OS 2/5<br><sub>[Core, clients and markets](#core-clients-and-markets) · [Functional plugins](#functional-plugins) · [Skins, pets and fun](#skins-pets-and-fun)</sub>
+- [Agent and company OS](#agent-and-company-os) · 59 · AI OS 4/5<br><sub>[Agent operating systems](#agent-operating-systems) · [Company OS and Paperclip](#company-os-and-paperclip) · [AI employees and advisors](#ai-employees-and-advisors)</sub>
+- [Cockpits and control planes](#cockpits-and-control-planes) · 41 · AI OS 5/5<br><sub>[Mission control](#mission-control) · [Cowork desktops](#cowork-desktops) · [Remote bridges](#remote-bridges) · [Offices, pets and status lights](#offices-pets-and-status-lights)</sub>
+- [Chat clients and add-ons](#chat-clients-and-add-ons) · 41 · AI OS 3/5<br><sub>[Self-hosted chat UIs](#self-hosted-chat-uis) · [Desktop and mobile clients](#desktop-and-mobile-clients) · [Browser and app add-ons](#browser-and-app-add-ons) · [Messenger chatbots](#messenger-chatbots)</sub>
+- [Home, body and devices](#home-body-and-devices) · 40 · AI OS 3/5<br><sub>[AI in the smart home](#ai-in-the-smart-home) · [Wearables, glasses and health](#wearables-glasses-and-health) · [Desk companions and gadgets](#desk-companions-and-gadgets) · [Robots and physical AI](#robots-and-physical-ai)</sub>
 
 ## Personal agents
 
 Always-on assistants you talk to on chat, phone and desktop.
+
+**AI OS Rating 5/5 · Core.** The always-on assistant is the face of an AI OS.
 
 ### Always-on assistants
 
@@ -237,6 +239,8 @@ Always-on assistants you talk to on chat, phone and desktop.
 
 The lobster family: OpenClaw, its forks and everything built for it.
 
+**AI OS Rating 4/5 · Strong.** Large ecosystem of channels and skills, worth reusing.
+
 ### Core, forks and deployments
 
 - **[openclaw](https://github.com/openclaw/openclaw)** `★ 394.6k` · **Top pick.** Open-source AI assistant on your own computer that answers in WhatsApp, Telegram and 20+ more apps.
@@ -303,6 +307,8 @@ The lobster family: OpenClaw, its forks and everything built for it.
 
 Nous Research's self-improving agent and its ecosystem.
 
+**AI OS Rating 5/5 · Core.** myOS runs Hermes on the Mac mini for Telegram and WhatsApp.
+
 ### Core and official plugins
 
 - **[hermes-agent](https://github.com/NousResearch/hermes-agent)** `★ 263.8k` · **Top pick.** Self-improving personal agent with memory and skills that answers on Telegram, Slack and more.
@@ -362,6 +368,8 @@ Nous Research's self-improving agent and its ecosystem.
 ## DeepSeek Harness
 
 DSH, where everything is a plugin, and the plugin world around it.
+
+**AI OS Rating 2/5 · Niche.** Interesting plugin model, not part of the myOS stack.
 
 ### Core, clients and markets
 
@@ -472,6 +480,8 @@ DSH, where everything is a plugin, and the plugin world around it.
 
 Platforms that run many agents like an OS or a company.
 
+**AI OS Rating 4/5 · Strong.** Patterns for many agents with roles, budgets and approvals.
+
 ### Agent operating systems
 
 - **[lobehub](https://github.com/lobehub/lobehub)** `★ 85.6k` · **Top pick.** Workspace that organizes your agents into 24/7 operations by hiring, scheduling and reporting.
@@ -546,6 +556,8 @@ Platforms that run many agents like an OS or a company.
 
 Where you see what your agents do and step in.
 
+**AI OS Rating 5/5 · Core.** Seeing and stopping agents in one place is a myOS promise.
+
 ### Mission control
 
 - **[builderz-labs/mission-control](https://github.com/builderz-labs/mission-control)** `★ 6.5k` · **Top pick.** Self-hosted control plane for agent fleets that dispatches tasks, reviews runs and tracks spend.
@@ -605,6 +617,8 @@ Where you see what your agents do and step in.
 
 Talk to any model from browser, desktop or messenger.
 
+**AI OS Rating 3/5 · Useful.** Good for reaching any model, the cockpit already covers daily use.
+
 ### Self-hosted chat UIs
 
 - **[open-webui](https://github.com/open-webui/open-webui)** `★ 158.8k` · **Top pick.** User-friendly AI interface that supports Ollama and OpenAI-compatible APIs.
@@ -663,6 +677,8 @@ Talk to any model from browser, desktop or messenger.
 ## Home, body and devices
 
 Your OS does not end at the screen.
+
+**AI OS Rating 3/5 · Useful.** Watch, phone and home extend the OS beyond the screen.
 
 ### AI in the smart home
 
@@ -742,6 +758,7 @@ Every list comes from the same 7,226 starred repos, sorted by the job they do. E
 2. Public on GitHub and mostly open source; check each license before you build on it.
 3. One home per repo: the job it does best decides the section.
 4. Inside a section: top picks first, then by stars.
+5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
 Star counts as of 2026-11-16. 8 archived repos are left out.
 
