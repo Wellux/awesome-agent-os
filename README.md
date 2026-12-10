@@ -764,7 +764,7 @@ Star counts as of 2026-11-16. 8 archived repos are left out.
 
 ## Contribute
 
-Know a repo that does one job better? Open an issue with the link and one sentence on the job it does. Details in [CONTRIBUTING.md](CONTRIBUTING.md).
+**Suggest by issue, the list is generated.** Know a repo that does one job better? [Open an issue](https://github.com/Wellux/awesome-agent-os/issues/new?template=new-pick.yml) with the link and one sentence on the job it does. The list is rebuilt from the maintainer's GitHub stars, so pull requests can't be merged here: the next update would overwrite them. Details in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Why this list exists
 

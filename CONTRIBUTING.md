@@ -2,6 +2,12 @@
 
 Thanks for helping. Every repo here has exactly one home, so a good suggestion says which job it does.
 
+## Suggest by issue, the list is generated
+
+This list is rebuilt by script from the maintainer's GitHub stars. Suggestions therefore come in as issues: a repo
+that fits gets starred and appears with a later update. Pull requests can't be merged, because the next update would
+overwrite them; they are closed with a short note, never as a judgement of the project.
+
 ## A repo gets in when
 
 1. Its repo is public, with a clear license.
@@ -11,13 +17,13 @@ Thanks for helping. Every repo here has exactly one home, so a good suggestion s
 
 ## How to suggest one
 
-Open an issue with the template **New pick**, or a pull request that adds one line in the right section:
+[Open an issue with the template **New pick**](https://github.com/Wellux/awesome-agent-os/issues/new?template=new-pick.yml) and fill in:
 
-```markdown
-- **[name](https://github.com/owner/name)** · One sentence on the job it does.
-```
+- the repository link,
+- the one job it does, in one sentence,
+- the section it belongs to, or "I am not sure".
 
-Star counts are filled in by script, leave them out. No affiliate links, no self-promotion without disclosure, and nothing
+Star counts and the order are set by script. No affiliate links, no self-promotion without disclosure, and nothing
 that gets around a service's terms, its bot protection or a paywall.
 
 ## Removing a repo
