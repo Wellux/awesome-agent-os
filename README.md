@@ -3,7 +3,7 @@
   <img alt="Awesome Agent OS: Personal agents and the ecosystems around them: OpenClaw, Hermes, DeepSeek Harness, cockpits, company OS and devices." src=".github/assets/header-hell.svg" width="100%">
 </picture>
 
-<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a> <img alt="492 repos" src="https://img.shields.io/badge/repos-492-1B8DBE?style=flat-square"> <img alt="8 categories" src="https://img.shields.io/badge/categories-8-1B8DBE?style=flat-square"> <img alt="3.8M stars combined" src="https://img.shields.io/badge/stars_combined-3.8M-1B8DBE?style=flat-square"> <img alt="updated 2026-12-15" src="https://img.shields.io/badge/updated-2026--12--15-95969A?style=flat-square"> <img alt="license CC0" src="https://img.shields.io/badge/license-CC0-95969A?style=flat-square"></p>
+<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a> <img alt="492 repos" src="https://img.shields.io/badge/repos-492-1B8DBE?style=flat-square"> <img alt="8 categories" src="https://img.shields.io/badge/categories-8-1B8DBE?style=flat-square"> <img alt="3.8M stars combined" src="https://img.shields.io/badge/stars_combined-3.8M-1B8DBE?style=flat-square"> <img alt="updated 2026-12-16" src="https://img.shields.io/badge/updated-2026--12--16-95969A?style=flat-square"> <img alt="license CC0" src="https://img.shields.io/badge/license-CC0-95969A?style=flat-square"></p>
 
 <h3 align="center">Agents that live with you, work for you and answer to you.</h3>
 
@@ -35,28 +35,29 @@ Always-on personal agents and everything that surrounds them: the OpenClaw, Herm
 
 Starred in the last seven days. Each one also sits in its section below.
 
+- [physical-ai](https://github.com/autonomous-ai/physical-ai) `★ 613` · Runs an operating system that gives AI agents cameras, microphones, voice and a physical body. In [Robots and physical AI](#robots-and-physical-ai).
 - [pocket-server](https://github.com/yayasoumah/pocket-server) `★ 845` · Mobile-first operating system for running and managing your own agents. In [Agent operating systems](#agent-operating-systems).
 - [openclaw-virtual-office](https://github.com/thx0701/openclaw-virtual-office) `★ 51` · Pixel-art office view that shows OpenClaw agent sessions and workers in real time. In [Dashboards and clients](#dashboards-and-clients).
-- [personal-corp-os](https://github.com/serejaris/personal-corp-os) `★ 249` · Skills and templates for Claude Code and Codex to run a one-person company with agents. In [Company OS and Paperclip](#company-os-and-paperclip).
+- [personal-corp-os](https://github.com/serejaris/personal-corp-os) `★ 250` · Skills and templates for Claude Code and Codex to run a one-person company with agents. In [Company OS and Paperclip](#company-os-and-paperclip).
 - [Life-Agent-RU-YEE](https://github.com/ru-yee/Life-Agent-RU-YEE) `★ 796` · Life-management agent that plans meals, groceries, schedules and household tasks. In [Always-on assistants](#always-on-assistants).
 - [osaurus](https://github.com/osaurus-ai/osaurus) `★ 8.3k` · Runs local or cloud models as a macOS agent with memory, tools and autonomous execution. In [Always-on assistants](#always-on-assistants).
 - [os-clovy](https://github.com/open-software-network/os-clovy) `★ 358` · Mac workspace for private local-model chat, dictation, meeting notes and a local agent. In [Desktop and mobile clients](#desktop-and-mobile-clients).
 - [omarqaterge/hermes-mobile-app](https://github.com/omarqaterge/hermes-mobile-app) `★ 178` · Native Android client for Hermes Agent that runs on-device through Termux. In [Clients and control rooms](#clients-and-control-rooms).
-- [mobius](https://github.com/nutshellai-tech/mobius) `★ 210` · Self-evolving agent OS that connects a team's AI agents, devices and compute. In [Agent operating systems](#agent-operating-systems).
-- [hermes-desktop-os1](https://github.com/nickvasilescu/hermes-desktop-os1) `★ 541` · Native macOS desktop client for Hermes Agent on cloud computers and SSH hosts. In [Clients and control rooms](#clients-and-control-rooms).
+- [mobius](https://github.com/nutshellai-tech/mobius) `★ 203` · Self-evolving agent OS that connects a team's AI agents, devices and compute. In [Agent operating systems](#agent-operating-systems).
+- [hermes-desktop-os1](https://github.com/nickvasilescu/hermes-desktop-os1) `★ 542` · Native macOS desktop client for Hermes Agent on cloud computers and SSH hosts. In [Clients and control rooms](#clients-and-control-rooms).
 - [agentic-os](https://github.com/modimihir07/agentic-os) `★ 237` · Orchestrates Hermes and other agent CLIs with a skills hub, scheduler and cost analytics. In [Clients and control rooms](#clients-and-control-rooms).
-- [Octopus-SI-OS](https://github.com/miuuyy/Octopus-SI-OS) `★ 1.4k` · Rust runtime that executes agents with operating-system-style scheduling and computer use. In [Agent operating systems](#agent-operating-systems).
-- [anythingllm-mobile](https://github.com/Mintplex-Labs/anythingllm-mobile) `★ 226` · Mobile app for local-first AI chat and agents, running on the phone. In [Desktop and mobile clients](#desktop-and-mobile-clients).
+- [Octopus-SI-OS](https://github.com/miuuyy/Octopus-SI-OS) `★ 1.5k` · Rust runtime that executes agents with operating-system-style scheduling and computer use. In [Agent operating systems](#agent-operating-systems).
+- [anythingllm-mobile](https://github.com/Mintplex-Labs/anythingllm-mobile) `★ 227` · Mobile app for local-first AI chat and agents, running on the phone. In [Desktop and mobile clients](#desktop-and-mobile-clients).
 - [MemOS-Cloud-OpenClaw-Plugin](https://github.com/MemTensor/MemOS-Cloud-OpenClaw-Plugin) `★ 373` · Gives OpenClaw agents long-term memory by recalling context before runs and saving chats after. In [Plugins, skills and workflows](#plugins-skills-and-workflows).
-- [xyne-spaces](https://github.com/juspay/xyne-spaces) `★ 839` · Collaborative workspace where people and agents run an organization's work together. In [Company OS and Paperclip](#company-os-and-paperclip).
+- [xyne-spaces](https://github.com/juspay/xyne-spaces) `★ 840` · Collaborative workspace where people and agents run an organization's work together. In [Company OS and Paperclip](#company-os-and-paperclip).
 - [ollama-reply](https://github.com/jose-donato/ollama-reply) `★ 250` · Browser extension that drafts social media replies with a local Ollama model. In [Browser and app add-ons](#browser-and-app-add-ons).
-- [taOS](https://github.com/jaylfc/taOS) `★ 621` · Self-hosted agent OS that keeps memory, chat, agents and files on your own hardware. In [Agent operating systems](#agent-operating-systems).
-- [Hermes-iOS](https://github.com/dylan-buck/Hermes-iOS) `★ 132` · Exposes iPhone camera, mic, health, location and notifications to Hermes Agent via MCP. In [Clients and control rooms](#clients-and-control-rooms).
+- [taOS](https://github.com/jaylfc/taOS) `★ 625` · Self-hosted agent OS that keeps memory, chat, agents and files on your own hardware. In [Agent operating systems](#agent-operating-systems).
+- [Hermes-iOS](https://github.com/dylan-buck/Hermes-iOS) `★ 133` · Exposes iPhone camera, mic, health, location and notifications to Hermes Agent via MCP. In [Clients and control rooms](#clients-and-control-rooms).
 - [t3-tots](https://github.com/Deepusleepy/t3-tots) `★ 254` · Companion add-on that runs Grok Bot alongside T3 Code. In [Grok Bot and single-agent bots](#grok-bot-and-single-agent-bots).
 - [hermes-tag](https://github.com/DanielLi202/hermes-tag) `★ 4` · Passes only the relevant thread messages to a Hermes agent when mentioned on Feishu or Slack. In [Extensions, recipes and guides](#extensions-recipes-and-guides).
 - [cherry-studio-app](https://github.com/CherryHQ/cherry-studio-app) `★ 4.1k` · Mobile chat app for cloud and local models with assistants, in iOS and Android. In [Desktop and mobile clients](#desktop-and-mobile-clients).
-- [SearchOS](https://github.com/antins-labs/SearchOS) `★ 421` · Schedules search agents as processes, the way an operating system schedules work. In [Agent operating systems](#agent-operating-systems).
-- [ANOLISA](https://github.com/agentic-os-org/ANOLISA) `★ 704` · Linux agentic OS with runtime, security, observability and response compression. In [Agent operating systems](#agent-operating-systems).
+- [SearchOS](https://github.com/antins-labs/SearchOS) `★ 407` · Schedules search agents as processes, the way an operating system schedules work. In [Agent operating systems](#agent-operating-systems).
+- [ANOLISA](https://github.com/agentic-os-org/ANOLISA) `★ 689` · Linux agentic OS with runtime, security, observability and response compression. In [Agent operating systems](#agent-operating-systems).
 - [agent-action-notifier](https://github.com/Afloat16/agent-action-notifier) `★ 2` · Sends email and desktop alerts when agents wait for human input and tracks requests in SQLite. In [Remote bridges](#remote-bridges).
 
 ## Start here
@@ -65,8 +66,8 @@ No time for 492 repos? Start with these 4, one per role. Add the rest when you f
 
 | Role | Pick | Why |
 |:--|:--|:--|
-| **Companion** | [hermes-agent](https://github.com/NousResearch/hermes-agent) `★ 272.4k` | Remembers you, learns new skills and answers on Telegram, Slack, WhatsApp and more |
-| **Company** | [paperclip](https://github.com/paperclipai/paperclip) `★ 122k` | Puts a whole team of agents to work with goals, roles and budgets |
+| **Companion** | [hermes-agent](https://github.com/NousResearch/hermes-agent) `★ 273.1k` | Remembers you, learns new skills and answers on Telegram, Slack, WhatsApp and more |
+| **Company** | [paperclip](https://github.com/paperclipai/paperclip) `★ 122.2k` | Puts a whole team of agents to work with goals, roles and budgets |
 | **Cockpit** | [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control) `★ 6.6k` | Shows every run, approval and cost so your agents answer to you |
 | **Wearable** | [omi](https://github.com/BasedHardware/omi) `★ 14.2k` | Takes your agent off the screen and into real conversations |
 
@@ -95,30 +96,30 @@ Always-on assistants you talk to on chat, phone and desktop.
 ### Always-on assistants
 
 - **[nanobot](https://github.com/HKUDS/nanobot)** `★ 50.8k` · **Top pick.** Ultra-light personal agent framework with web UI, memory and MCP.
-- **[AstrBot](https://github.com/AstrBotDevs/AstrBot)** `★ 48.4k` · Agent assistant that plugs into many messengers and models.
-- **[CowAgent](https://github.com/zhayujie/CowAgent)** `★ 48.3k` · Personal AI assistant and agent harness that plans tasks, runs tools and skills, and keeps memory.
+- **[AstrBot](https://github.com/AstrBotDevs/AstrBot)** `★ 48.5k` · Agent assistant that plugs into many messengers and models.
+- **[CowAgent](https://github.com/zhayujie/CowAgent)** `★ 48.4k` · Personal AI assistant and agent harness that plans tasks, runs tools and skills, and keeps memory.
 - **[zeroclaw](https://github.com/zeroclaw-labs/zeroclaw)** `★ 33.8k` · Small, fast autonomous AI personal assistant infrastructure for any OS and platform.
 - **[nanoclaw](https://github.com/nanocoai/nanoclaw)** `★ 31.3k` · Lightweight OpenClaw alternative in containers that connects to WhatsApp, Telegram and Slack.
-- **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** `★ 21.9k` · Personal AI that runs on your own devices.
+- **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** `★ 22.1k` · Personal AI that runs on your own devices.
 - **[agent-zero](https://github.com/agent0ai/agent-zero)** `★ 20.1k` · AI agent framework for building autonomous assistants.
 - **[eliza](https://github.com/elizaOS/eliza)** `★ 20k` · Open-source agentic operating system for building and running autonomous agents.
 - **[leon](https://github.com/leon-ai/leon)** `★ 17.8k` · Open-source personal assistant that can run offline, with speech recognition and synthesis.
-- **[Octop](https://github.com/TencentCloud/Octop)** `★ 13.6k` · Self-hosted AI assistant for multiple users and agents, reachable from many chat apps.
+- **[Octop](https://github.com/TencentCloud/Octop)** `★ 13.5k` · Self-hosted AI assistant for multiple users and agents, reachable from many chat apps.
 - **[ironclaw](https://github.com/nearai/ironclaw)** `★ 12.7k` · Agent OS focused on privacy, security and extensibility, written in Rust.
 - **[osaurus](https://github.com/osaurus-ai/osaurus)** `★ 8.3k` · Runs local or cloud models as a macOS agent with memory, tools and autonomous execution.
 - **[openhanako](https://github.com/liliMozi/openhanako)** `★ 6.9k` · Personal AI agent with memory, personality and autonomy.
 - **[the-open-agent/openagent](https://github.com/the-open-agent/openagent)** `★ 5.8k` · Personal AI assistant built on LLMs, RAG and agent loops, with computer use and browser use.
-- **[andee](https://github.com/kuafuai/andee)** `★ 5.1k` · Personal agent that operates any phone or Mac app like a user, with memory kept on device.
-- **[mercury-agent](https://github.com/cosmicstack-labs/mercury-agent)** `★ 4.1k` · Always-on AI agent with permission-hardened tools, token budgets and multi-channel access.
+- **[andee](https://github.com/kuafuai/andee)** `★ 4.4k` · Personal agent that operates any phone or Mac app like a user, with memory kept on device.
+- **[mercury-agent](https://github.com/cosmicstack-labs/mercury-agent)** `★ 4.2k` · Always-on AI agent with permission-hardened tools, token budgets and multi-channel access.
 - **[MIRIX](https://github.com/Mirix-AI/MIRIX)** `★ 3.5k` · Runs a multi-agent personal assistant that captures screen activity into structured memory.
 - **[bitterbot-desktop](https://github.com/Bitterbot-AI/bitterbot-desktop)** `★ 2.5k` · Personal agent with living memory, a dream engine and skills that must prove themselves.
 - **[724-office](https://github.com/wangziqi06/724-office)** `★ 1k` · Self-evolving AI agent system in pure Python with 36 tools and MCP plugins.
 - **[Comma](https://github.com/AFK-surf/Comma)** `★ 841` · Always-on, proactive open-source personal assistant with browser, computer use and files.
 - **[Life-Agent-RU-YEE](https://github.com/ru-yee/Life-Agent-RU-YEE)** `★ 796` · Life-management agent that plans meals, groceries, schedules and household tasks.
-- **[uniichat](https://github.com/VictorTaelin/uniichat)** `★ 710` · Self-hostable agent server built around one never-ending chat with summary-tree memory.
-- **[OpenInstinct](https://github.com/Merit-Systems/OpenInstinct)** `★ 520` · Runs a personal assistant reachable over iMessage and keeps passwords in a vault.
-- **[xiryn](https://github.com/SouravBeraAkaSpeed/xiryn)** `★ 450` · Open-source personal agent that runs on your own computer, like Muse, Grok Bot and Dots.
-- **[claudeclaw](https://github.com/robonuggets/claudeclaw)** `★ 128` · Blueprint for persistent, multi-agent Claude Code setups reachable through Telegram and Discord.
+- **[uniichat](https://github.com/VictorTaelin/uniichat)** `★ 711` · Self-hostable agent server built around one never-ending chat with summary-tree memory.
+- **[OpenInstinct](https://github.com/Merit-Systems/OpenInstinct)** `★ 521` · Runs a personal assistant reachable over iMessage and keeps passwords in a vault.
+- **[xiryn](https://github.com/SouravBeraAkaSpeed/xiryn)** `★ 449` · Open-source personal agent that runs on your own computer, like Muse, Grok Bot and Dots.
+- **[claudeclaw](https://github.com/robonuggets/claudeclaw)** `★ 127` · Blueprint for persistent, multi-agent Claude Code setups reachable through Telegram and Discord.
 - **[melete](https://github.com/ychampion/melete)** `★ 20` · Always-on personal agent with its own computer that remembers your work and keeps going.
 - **[ambient](https://github.com/LukeSutor/ambient)** `★ 10` · Local-first assistant with web search, code execution, memory, and Gmail and Calendar access.
 - **[Nova](https://github.com/NoirElaina/Nova)** `★ 2` · Desktop AI assistant with MCP tool integration and a local skills system.
@@ -127,8 +128,8 @@ Always-on assistants you talk to on chat, phone and desktop.
 
 - **[eigent](https://github.com/eigent-ai/eigent)** `★ 16k` · **Top pick.** Open-source cowork desktop, a local and free alternative to Claude Cowork and Codex.
 - **[FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus)** `★ 59.1k` · Open-source general-purpose agent project, an open take on Manus.
-- **[OpenMausBot](https://github.com/milind-soni/OpenMausBot)** `★ 32.4k` · Open-source Grok Bot alternative with a virtual machine that bots can use.
-- **[agenticSeek](https://github.com/Fosowl/agenticSeek)** `★ 27.7k` · Fully local, API-free autonomous agent that thinks, browses the web and writes code.
+- **[OpenMausBot](https://github.com/milind-soni/OpenMausBot)** `★ 32.5k` · Open-source Grok Bot alternative with a virtual machine that bots can use.
+- **[agenticSeek](https://github.com/Fosowl/agenticSeek)** `★ 27.8k` · Fully local, API-free autonomous agent that thinks, browses the web and writes code.
 - **[openwork](https://github.com/different-ai/openwork)** `★ 24.8k` · Open-source alternative to Claude Cowork, powered by opencode.
 - **[openworker](https://github.com/andrewyng/openworker)** `★ 23.6k` · Open-source desktop AI coworker that delivers finished work with any model.
 - **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** `★ 15.8k` · Open-source AI coworkers that each get their own computer with a browser, files and tools.
@@ -141,7 +142,7 @@ Always-on assistants you talk to on chat, phone and desktop.
 - **[Kun](https://github.com/KunAgent/Kun)** `★ 6.4k` · Local-first agent workspace for coding, writing, design and research tasks.
 - **[composio-community/open-claude-cowork](https://github.com/composio-community/open-claude-cowork)** `★ 4.3k` · Alternative to Claude Cowork with 500+ SaaS app integrations, released as open source.
 - **[DevAgentForge/Open-Claude-Cowork](https://github.com/DevAgentForge/Open-Claude-Cowork)** `★ 3.4k` · Desktop Claude Cowork alternative for coding and file work; the repo has no license file.
-- **[pinvou-agent](https://github.com/Pinvou/pinvou-agent)** `★ 3.1k` · Local-first desktop AI agent that works on files, knowledge, tools and workflows.
+- **[pinvou-agent](https://github.com/Pinvou/pinvou-agent)** `★ 3k` · Local-first desktop AI agent that works on files, knowledge, tools and workflows.
 - **[OpenSwarm](https://github.com/VRSEN/OpenSwarm)** `★ 2.9k` · Claude Code-style agent for everything except coding.
 - **[LiveAgent](https://github.com/Stack-Cairn/LiveAgent)** `★ 2.3k` · Customizable AI agent desktop client with web UI access and MCP and skills support.
 - **[OpenDuet](https://github.com/CopilotKit/OpenDuet)** `★ 2.2k` · Open-source template for a proactive AI agent that does your work and keeps you in the loop.
@@ -151,7 +152,7 @@ Always-on assistants you talk to on chat, phone and desktop.
 - **[OpenRoom](https://github.com/MiniMax-AI/OpenRoom)** `★ 1.3k` · Browser-based desktop where an AI agent operates every app through natural language.
 - **[henryalps/OpenManus](https://github.com/henryalps/OpenManus)** `★ 962` · Open-source effort to replicate the capabilities of the Manus AI agent.
 - **[open-duet](https://github.com/browser-use/open-duet)** `★ 514` · Card feed where agents finish work and you decide on each result with one click.
-- **[10xProductivity](https://github.com/ZhixiangLuo/10xProductivity)** `★ 492` · Personal AI assistant for work inside corporate constraints, built on coding agents.
+- **[10xProductivity](https://github.com/ZhixiangLuo/10xProductivity)** `★ 478` · Personal AI assistant for work inside corporate constraints, built on coding agents.
 - **[Shashankss1205/OpenDots](https://github.com/Shashankss1205/OpenDots)** `★ 41` · Open-source runtime for persistent AI agents that pursue goals and react to events.
 - **[diggerhq/opendots](https://github.com/diggerhq/opendots)** `★ 33` · Always-on personal agent you own, on the model you choose, as an alternative to OpenAI's Dots.
 - **[Clawds](https://github.com/ClawdsAgent/Clawds)** `★ 4` · Local multi-agent workspace powered by Claude Code and your own models, an open Dots alternative.
@@ -160,17 +161,17 @@ Always-on assistants you talk to on chat, phone and desktop.
 
 - **[Codync](https://github.com/leepokai/Codync)** `★ 2.7k` · Open-source Grok Bot alternative to message Claude Code, Codex, Gemini CLI and Cursor agents.
 - **[gawkbot](https://github.com/najmuzzaman-mohammad/gawkbot)** `★ 1.6k` · Open-source Grok bot that automates menial work through AI models and builds microapps.
-- **[hypergrok-trading-desk](https://github.com/galleonlabs/hypergrok-trading-desk)** `★ 722` · Hyperliquid trading desk for agents with seven roles, 17 skills and keyless market tools.
-- **[RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot)** `★ 534` · Bilingual curated list of Grok Bot resources: always-on AI teammates with their own cloud computer.
-- **[awesome-grokbot](https://github.com/kydlikebtc/awesome-grokbot)** `★ 531` · Bilingual catalog of live Grok Bot shares with status-checked links.
-- **[superbot](https://github.com/davidondrej/superbot)** `★ 524` · Self-hosted personal agent bot in Rust, offered as an alternative to Grok Bot.
+- **[hypergrok-trading-desk](https://github.com/galleonlabs/hypergrok-trading-desk)** `★ 728` · Hyperliquid trading desk for agents with seven roles, 17 skills and keyless market tools.
+- **[RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot)** `★ 535` · Bilingual curated list of Grok Bot resources: always-on AI teammates with their own cloud computer.
+- **[superbot](https://github.com/davidondrej/superbot)** `★ 527` · Self-hosted personal agent bot in Rust, offered as an alternative to Grok Bot.
 - **[opengrok](https://github.com/OnlyTerp/opengrok)** `★ 518` · Runs any model in Grok Bot with one-command setup and a model picker UI.
-- **[botdirectory.ai](https://github.com/elie222/botdirectory.ai)** `★ 380` · Open-source directory of agent-bot prompts for Grok Bot, Rakazo and other agents.
+- **[awesome-grokbot](https://github.com/kydlikebtc/awesome-grokbot)** `★ 444` · Bilingual catalog of live Grok Bot shares with status-checked links.
+- **[botdirectory.ai](https://github.com/elie222/botdirectory.ai)** `★ 381` · Open-source directory of agent-bot prompts for Grok Bot, Rakazo and other agents.
 - **[t3-tots](https://github.com/Deepusleepy/t3-tots)** `★ 254` · Companion add-on that runs Grok Bot alongside T3 Code.
 - **[grok-ship](https://github.com/kunchenguid/grok-ship)** `★ 214` · Turns a Grok Bot into a software factory.
 - **[ZeroPointRepo/awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot)** `★ 146` · Grok Bot skills, plugins and MCP servers: 60+ verified entries plus self-hosted alternatives.
 - **[grokrouter](https://github.com/promptadvisers/grokrouter)** `★ 85` · Reversible router that lets Grok Bot use Codex and OpenRouter models on Mac.
-- **[GrokBotDev](https://github.com/ZeroPointRepo/GrokBotDev)** `★ 71` · Open directory of Grok Bot prompts, plugins and use cases; pull requests are the write API.
+- **[GrokBotDev](https://github.com/ZeroPointRepo/GrokBotDev)** `★ 72` · Open directory of Grok Bot prompts, plugins and use cases; pull requests are the write API.
 - **[grokbot-imessage-skill](https://github.com/jeffhuber/grokbot-imessage-skill)** `★ 49` · Grok Bot skill that reads, triages, searches and sends iMessages through a local macOS helper.
 - **[Bigibyte/awesome-grok-bot](https://github.com/Bigibyte/awesome-grok-bot)** `★ 20` · Beginner guide and curated resources for an AI teammate app with bots, skills and connectors.
 - **[grok-bot-skill](https://github.com/adamanz/grok-bot-skill)** `★ 19` · Agent skill to chat with Grok Bot teammates and create new Grok Bots from the command line.
@@ -186,9 +187,9 @@ Always-on assistants you talk to on chat, phone and desktop.
 - **[N.E.K.O](https://github.com/Project-N-E-K-O/N.E.K.O)** `★ 3.4k` · Runs open-source companion agents with voice, vision, avatars and a plugin market.
 - **[my-neuro](https://github.com/morettt/my-neuro)** `★ 1.5k` · Live2D desktop companion with customizable characters, voice chat and long-term memory.
 - **[handcrafted-persona-engine](https://github.com/elevenyellow/handcrafted-persona-engine)** `★ 1.4k` · Interactive AI avatar engine using Live2D, LLM, ASR, TTS and RVC for VTubing and streaming.
-- **[Shinsekai](https://github.com/RachelForster/Shinsekai)** `★ 918` · Desktop app for story RPG characters with LLM dialogue, emotion-linked sprites and TTS.
-- **[Marinara-Engine](https://github.com/Pasta-Devs/Marinara-Engine)** `★ 825` · Local plug-and-play AI chat, roleplay and game engine for playing with characters.
-- **[bluey-by-riley](https://github.com/rbrown101010/bluey-by-riley)** `★ 625` · Blueberry character on iPhone that points at and acts on your Mac.
+- **[Shinsekai](https://github.com/RachelForster/Shinsekai)** `★ 922` · Desktop app for story RPG characters with LLM dialogue, emotion-linked sprites and TTS.
+- **[Marinara-Engine](https://github.com/Pasta-Devs/Marinara-Engine)** `★ 826` · Local plug-and-play AI chat, roleplay and game engine for playing with characters.
+- **[bluey-by-riley](https://github.com/rbrown101010/bluey-by-riley)** `★ 630` · Blueberry character on iPhone that points at and acts on your Mac.
 - **[Agentic-Desktop-Pet](https://github.com/jihe520/Agentic-Desktop-Pet)** `★ 347` · Desktop pet companion with LLM chat, memory, emotion and RPG mechanics in Godot.
 - **[Awesome-Personalized-LLM](https://github.com/AiHubCN/Awesome-Personalized-LLM)** `★ 149` · Curated datasets, papers and applications on role-playing abilities of LLMs.
 
@@ -200,10 +201,10 @@ Always-on assistants you talk to on chat, phone and desktop.
 - **[isair/jarvis](https://github.com/isair/jarvis)** `★ 2.5k` · Private local assistant for the desktop with voice and text chat, memory, dictation and MCP tools.
 - **[Jarvis-Desktop-Voice-Assistant](https://github.com/kishanrajput23/Jarvis-Desktop-Voice-Assistant)** `★ 1.1k` · Python desktop voice assistant that runs system-level commands using speech recognition.
 - **[ethanplusai/jarvis](https://github.com/ethanplusai/jarvis)** `★ 1.1k` · Voice assistant for Claude Code: talk to your Mac and it brainstorms and builds projects.
-- **[atticus-mac](https://github.com/SaarthurR/atticus-mac)** `★ 998` · Hold-to-talk voice assistant for macOS that keeps memory and learns your shortcuts.
+- **[atticus-mac](https://github.com/SaarthurR/atticus-mac)** `★ 1k` · Hold-to-talk voice assistant for macOS that keeps memory and learns your shortcuts.
 - **[LocalAIVoiceChat](https://github.com/KoljaB/LocalAIVoiceChat)** `★ 741` · Local spoken conversation with AI in a custom voice, based on Zephyr 7B and RealtimeSTT.
 - **[jarvis-mlx](https://github.com/huwprosser/jarvis-mlx)** `★ 549` · Offline JARVIS-style productivity assistant that runs on a MacBook with MLX.
-- **[CAAL](https://github.com/CoreWorxLab/CAAL)** `★ 447` · Local voice assistant that gains abilities from n8n workflows exposed as MCP tools.
+- **[CAAL](https://github.com/CoreWorxLab/CAAL)** `★ 446` · Local voice assistant that gains abilities from n8n workflows exposed as MCP tools.
 - **[GPT-Automator](https://github.com/chidiwilliams/GPT-Automator)** `★ 255` · Voice-controlled Mac assistant built on GPT and LangChain.
 - **[omarchy-voice](https://github.com/wombatoperator/omarchy-voice)** `★ 230` · Voice control and durable desktop tasks for Omarchy Linux with OpenAI speech and a policy gate.
 - **[brabble](https://github.com/steipete/brabble)** `★ 179` · Talk to your agent with a wake phrase and run hooks after trigger commands, all locally.
@@ -224,12 +225,12 @@ The lobster family: OpenClaw, its forks and everything built for it.
 
 ### Core, forks and deployments
 
-- **[openclaw](https://github.com/openclaw/openclaw)** `★ 396.2k` · **Top pick.** Open-source AI assistant on your own computer that answers in WhatsApp, Telegram and 20+ more apps.
+- **[openclaw](https://github.com/openclaw/openclaw)** `★ 396.3k` · **Top pick.** Open-source AI assistant on your own computer that answers in WhatsApp, Telegram and 20+ more apps.
 - **[moltworker](https://github.com/cloudflare/moltworker)** `★ 9.9k` · Runs OpenClaw, formerly Moltbot and Clawdbot, on Cloudflare Workers.
 - **[openclaw-termux](https://github.com/mithun50/openclaw-termux)** `★ 1.8k` · Flutter app that runs the OpenClaw AI gateway on Android with a built-in terminal.
 - **[secure-openclaw](https://github.com/composio-community/secure-openclaw)** `★ 1.2k` · Personal 24x7 AI assistant like OpenClaw that runs on WhatsApp, Telegram and other messengers.
 - **[OpenClawHomeAssistant](https://github.com/techartdev/OpenClawHomeAssistant)** `★ 533` · Home Assistant add-on that runs the OpenClaw assistant.
-- **[openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise)** `★ 513` · Enterprise control plane for agentic workloads, filed under OpenClaw by its name.
+- **[openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise)** `★ 516` · Enterprise control plane for agentic workloads, filed under OpenClaw by its name.
 - **[openclaw-operator](https://github.com/stubbi/openclaw-operator)** `★ 400` · Kubernetes operator that deploys and manages OpenClaw agents with security and observability.
 - **[vercel-openclaw](https://github.com/steipete/vercel-openclaw)** `★ 4` · Deploys OpenClaw on Vercel.
 
@@ -249,8 +250,8 @@ The lobster family: OpenClaw, its forks and everything built for it.
 - **[openclaw-guardian](https://github.com/LeoYeAI/openclaw-guardian)** `★ 571` · Watchdog for the OpenClaw gateway with auto-repair, git-based rollback and daily snapshots.
 - **[ComfyUI_Skills_OpenClaw](https://github.com/HuangYuChuh/ComfyUI_Skills_OpenClaw)** `★ 427` · ComfyUI workflow skills for OpenClaw, Hermes Agent, Codex and Claude Code.
 - **[MemOS-Cloud-OpenClaw-Plugin](https://github.com/MemTensor/MemOS-Cloud-OpenClaw-Plugin)** `★ 373` · Gives OpenClaw agents long-term memory by recalling context before runs and saving chats after.
-- **[meta-ads-kit](https://github.com/TheMattBerman/meta-ads-kit)** `★ 367` · Open-source AI ad manager that briefs you on Meta Ads, built with OpenClaw and social-cli.
-- **[google-ads-copilot](https://github.com/TheMattBerman/google-ads-copilot)** `★ 245` · Kit for Google Ads audits, MCP-connected reads, export analysis and draft or apply workflows.
+- **[meta-ads-kit](https://github.com/TheMattBerman/meta-ads-kit)** `★ 368` · Open-source AI ad manager that briefs you on Meta Ads, built with OpenClaw and social-cli.
+- **[google-ads-copilot](https://github.com/TheMattBerman/google-ads-copilot)** `★ 244` · Kit for Google Ads audits, MCP-connected reads, export analysis and draft or apply workflows.
 - **[skillrush-town](https://github.com/LearnPrompt/skillrush-town)** `★ 114` · Daily snapshots of the ClawHub top 100 skills and a radar for emerging AI skills.
 - **[seo-kit](https://github.com/TheMattBerman/seo-kit)** `★ 102` · Two OpenClaw skills that find keywords, write content and monitor rankings.
 - **[first-1000-kit](https://github.com/TheMattBerman/first-1000-kit)** `★ 78` · Open-source AI go-to-market system built on OpenClaw.
@@ -271,10 +272,10 @@ The lobster family: OpenClaw, its forks and everything built for it.
 - **[tenacitOS](https://github.com/carlosazaustre/tenacitOS)** `★ 1.3k` · Mission control dashboard for OpenClaw.
 - **[crabwalk](https://github.com/crabwise-ai/crabwalk)** `★ 871` · Real-time companion monitor for OpenClaw agents.
 - **[robsannaa/mission-control](https://github.com/robsannaa/mission-control)** `★ 623` · GUI that runs on an OpenClaw host and manages it without touching the CLI.
-- **[ClawWork](https://github.com/clawwork-ai/ClawWork)** `★ 536` · Desktop client that connects to your own OpenClaw for multi-session work.
+- **[ClawWork](https://github.com/clawwork-ai/ClawWork)** `★ 537` · Desktop client that connects to your own OpenClaw for multi-session work.
 - **[openclaw-dashboard](https://github.com/mudrii/openclaw-dashboard)** `★ 464` · Zero-dependency command center for OpenClaw agents with cost tracking and monitoring.
-- **[AgentOS](https://github.com/SapienXai/AgentOS)** `★ 146` · Native control plane for OpenClaw to manage agents, tasks, models and context.
-- **[voicepe-realtime](https://github.com/TristanBrotherton/voicepe-realtime)** `★ 114` · Realtime voice assistant for the Voice PE that connects OpenClaw and Home Assistant.
+- **[AgentOS](https://github.com/SapienXai/AgentOS)** `★ 147` · Native control plane for OpenClaw to manage agents, tasks, models and context.
+- **[voicepe-realtime](https://github.com/TristanBrotherton/voicepe-realtime)** `★ 115` · Realtime voice assistant for the Voice PE that connects OpenClaw and Home Assistant.
 - **[openclaw-virtual-office](https://github.com/thx0701/openclaw-virtual-office)** `★ 51` · Pixel-art office view that shows OpenClaw agent sessions and workers in real time.
 
 ### Use cases and guides
@@ -294,29 +295,29 @@ Nous Research's self-improving agent and its ecosystem.
 
 ### Core and official plugins
 
-- **[hermes-agent](https://github.com/NousResearch/hermes-agent)** `★ 272.4k` · **Top pick.** Self-improving personal agent with memory and skills that answers on Telegram, Slack and more.
+- **[hermes-agent](https://github.com/NousResearch/hermes-agent)** `★ 273.1k` · **Top pick.** Self-improving personal agent with memory and skills that answers on Telegram, Slack and more.
 - **[hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution)** `★ 6k` · Evolves Hermes Agent skills, prompts and code with DSPy and GEPA.
 - **[autonovel](https://github.com/NousResearch/autonovel)** `★ 1.7k` · Autonomous novel writing pipeline built on Hermes Agent.
-- **[hermes-official-plugins](https://github.com/NousResearch/hermes-official-plugins)** `★ 940` · Official Hermes Agent plugins from Nous Research, including Home Assistant and Spotify.
+- **[hermes-official-plugins](https://github.com/NousResearch/hermes-official-plugins)** `★ 943` · Official Hermes Agent plugins from Nous Research, including Home Assistant and Spotify.
 
 ### Clients and control rooms
 
-- **[hermes-webui](https://github.com/nesquena/hermes-webui)** `★ 19.8k` · **Top pick.** Use Hermes from the browser or your phone.
+- **[hermes-webui](https://github.com/nesquena/hermes-webui)** `★ 19.9k` · **Top pick.** Use Hermes from the browser or your phone.
 - **[fathah/hermes-desktop](https://github.com/fathah/hermes-desktop)** `★ 14.7k` · Desktop companion app for Hermes Agent.
 - **[hermes-workspace](https://github.com/outsourc-e/hermes-workspace)** `★ 6.9k` · Web workspace for Hermes Agent with chat, terminal, memory, skills and an inspector.
-- **[hermex](https://github.com/uzairansaruzi/hermex)** `★ 2.2k` · Native iPhone app for your Hermes agent.
+- **[hermex](https://github.com/uzairansaruzi/hermex)** `★ 2.3k` · Native iPhone app for your Hermes agent.
 - **[dodo-reach/hermes-desktop](https://github.com/dodo-reach/hermes-desktop)** `★ 2k` · Mac app for managing Hermes over pure SSH, with no gateways or exposed ports.
-- **[Hermes-CN-Desktop](https://github.com/Eynzof/Hermes-CN-Desktop)** `★ 2k` · Windows-first Tauri desktop client for the Hermes Agent core.
 - **[hermes-browser-extension](https://github.com/abundantbeing/hermes-browser-extension)** `★ 1.9k` · Browser side panel that connects web page context to a local Hermes Agent runtime.
-- **[hermes-agent-control-room](https://github.com/shannhk/hermes-agent-control-room)** `★ 744` · Control-room template for managing Hermes agents, from one VPS agent to specialist teams.
-- **[hermes-gadget-sdk](https://github.com/Adolanium/hermes-gadget-sdk)** `★ 634` · SDK for voice and text devices for Hermes Agent, with ESP32 firmware and a desktop simulator.
+- **[Hermes-CN-Desktop](https://github.com/Eynzof/Hermes-CN-Desktop)** `★ 1.9k` · Windows-first Tauri desktop client for the Hermes Agent core.
+- **[hermes-agent-control-room](https://github.com/shannhk/hermes-agent-control-room)** `★ 745` · Control-room template for managing Hermes agents, from one VPS agent to specialist teams.
+- **[hermes-gadget-sdk](https://github.com/Adolanium/hermes-gadget-sdk)** `★ 636` · SDK for voice and text devices for Hermes Agent, with ESP32 firmware and a desktop simulator.
 - **[minions](https://github.com/agent37-platform/minions)** `★ 633` · Mission-control dashboard for managing a fleet of Hermes agents.
-- **[hermes-desktop-os1](https://github.com/nickvasilescu/hermes-desktop-os1)** `★ 541` · Native macOS desktop client for Hermes Agent on cloud computers and SSH hosts.
+- **[hermes-desktop-os1](https://github.com/nickvasilescu/hermes-desktop-os1)** `★ 542` · Native macOS desktop client for Hermes Agent on cloud computers and SSH hosts.
 - **[agentic-os](https://github.com/modimihir07/agentic-os)** `★ 237` · Orchestrates Hermes and other agent CLIs with a skills hub, scheduler and cost analytics.
 - **[omarqaterge/hermes-mobile-app](https://github.com/omarqaterge/hermes-mobile-app)** `★ 178` · Native Android client for Hermes Agent that runs on-device through Termux.
-- **[Caduceus](https://github.com/dont-see-big-shark/Caduceus)** `★ 167` · Cross-platform native client for multi-agent systems such as Hermes Agent and OpenClaw.
-- **[Hermes-Control-Deck](https://github.com/filipj9/Hermes-Control-Deck)** `★ 138` · CLI-first mobile PWA control deck for Hermes WebUI and local Codex CLI.
-- **[Hermes-iOS](https://github.com/dylan-buck/Hermes-iOS)** `★ 132` · Exposes iPhone camera, mic, health, location and notifications to Hermes Agent via MCP.
+- **[Caduceus](https://github.com/dont-see-big-shark/Caduceus)** `★ 158` · Cross-platform native client for multi-agent systems such as Hermes Agent and OpenClaw.
+- **[Hermes-Control-Deck](https://github.com/filipj9/Hermes-Control-Deck)** `★ 142` · CLI-first mobile PWA control deck for Hermes WebUI and local Codex CLI.
+- **[Hermes-iOS](https://github.com/dylan-buck/Hermes-iOS)** `★ 133` · Exposes iPhone camera, mic, health, location and notifications to Hermes Agent via MCP.
 - **[CodeUpdaterBot/Hermes-Mobile-App](https://github.com/CodeUpdaterBot/Hermes-Mobile-App)** `★ 81` · Cross-platform Tauri app to control Hermes bots running on your own computer from anywhere.
 - **[hermes-canvas](https://github.com/tonbistudio/hermes-canvas)** `★ 60` · Frontend UI studio built into the Hermes Agent web dashboard.
 - **[hearth](https://github.com/shantanugoel/hearth)** `★ 49` · E-paper household memory board where a Hermes agent files voice notes, shopping and alarms.
@@ -333,9 +334,9 @@ Nous Research's self-improving agent and its ecosystem.
 - **[memory-os](https://github.com/ClaudioDrews/memory-os)** `★ 1.4k` · Seven-layer memory system for Hermes Agent with Qdrant, structured facts and fabric recall.
 - **[hermes-ecosystem](https://github.com/ksimback/hermes-ecosystem)** `★ 1.4k` · Hermes Atlas: install guidance, skill picks and a curated catalog of Hermes Agent projects.
 - **[Hermes-USB-Portable](https://github.com/techjarves/Hermes-USB-Portable)** `★ 587` · Portable package that runs Hermes Agent from a USB drive without installing anything.
-- **[hermes-skill-factory](https://github.com/Romanescu11/hermes-skill-factory)** `★ 573` · Hermes plugin that watches your workflows and turns them into reusable skills automatically.
+- **[hermes-skill-factory](https://github.com/Romanescu11/hermes-skill-factory)** `★ 572` · Hermes plugin that watches your workflows and turns them into reusable skills automatically.
 - **[hermes-multi-agent-workflow](https://github.com/tonbistudio/hermes-multi-agent-workflow)** `★ 514` · Template for a multi-agent Hermes triage pipeline with one human approval gate on a Kanban board.
-- **[awesome-hermes-usecases](https://github.com/aliaihub/awesome-hermes-usecases)** `★ 323` · Curated real-world use cases for Hermes Agent, backed by primary sources.
+- **[awesome-hermes-usecases](https://github.com/aliaihub/awesome-hermes-usecases)** `★ 325` · Curated real-world use cases for Hermes Agent, backed by primary sources.
 - **[hermes-agent-idea-workflow](https://github.com/AkoliteZA/hermes-agent-idea-workflow)** `★ 282` · Hermes Agent skills that turn rough ideas into design docs and implementation specs.
 - **[hermes-recipes](https://github.com/notwitcheer/hermes-recipes)** `★ 157` · Tested Hermes Agent recipes for configs, deploys, MCP and automations.
 - **[hermes-tool-router](https://github.com/AtlasOmnia/hermes-tool-router)** `★ 150` · Deterministic, fail-open tool routing for Hermes Agent with an optional local-model fallback.
@@ -361,47 +362,47 @@ DSH, where everything is a plugin, and the plugin world around it.
 
 ### Core, clients and markets
 
-- **[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** `★ 295.2k` · **Top pick.** Agent harness from DeepSeek where everything is a plugin.
-- **[anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)** `★ 37.7k` · **Top pick.** Desktop app for the DeepSeek Harness plugin ecosystem, built as a plugin itself.
+- **[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** `★ 295.7k` · **Top pick.** Agent harness from DeepSeek where everything is a plugin.
+- **[anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)** `★ 37.8k` · **Top pick.** Desktop app for the DeepSeek Harness plugin ecosystem, built as a plugin itself.
 - **[awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)** `★ 26.7k` · **Top pick.** Curated list of plugins for DeepSeek Harness.
-- **[dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** `★ 54.5k` · Runs DeepSeek Harness on a phone and lets it remote-control a desktop computer.
+- **[dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** `★ 57.1k` · Runs DeepSeek Harness on a phone and lets it remote-control a desktop computer.
 - **[dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** `★ 25.5k` · Early prototype of a more autonomous agent system from DeepSeek.
-- **[dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop)** `★ 20.8k` · Desktop version of DeepSeek Harness.
+- **[dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop)** `★ 20.2k` · Desktop version of DeepSeek Harness.
 - **[dsh-market](https://github.com/dsh-market/dsh-market)** `★ 14.8k` · Plugin market inside DeepSeek Harness with browse, search and one-click install.
 - **[dsh-web](https://github.com/zhu1090093659/dsh-web)** `★ 10.8k` · Web plugin ecosystem for DeepSeek Harness where everything is a plugin shared through a workshop.
-- **[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)** `★ 9k` · Terminal UI plugin for DeepSeek Harness with mouse support and a pixel whale mascot.
+- **[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)** `★ 9.1k` · Terminal UI plugin for DeepSeek Harness with mouse support and a pixel whale mascot.
 - **[EAC-Desktop](https://github.com/Ebony-Vinyl/EAC-Desktop)** `★ 4.1k` · Desktop app for DeepSeek Harness built to run hundreds of DSH plugins side by side.
 - **[DSHA](https://github.com/DSH-APP/DSHA)** `★ 4k` · Runs DeepSeek Harness on Android phones without root or Termux, in a full Ubuntu environment.
-- **[deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop)** `★ 3.8k` · Tauri desktop app for DeepSeek Harness with an 8 MB installer and preset plugins.
+- **[deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop)** `★ 3.7k` · Tauri desktop app for DeepSeek Harness with an 8 MB installer and preset plugins.
 - **[dsh-pocket](https://github.com/shaobeichen/dsh-pocket)** `★ 3.3k` · Open DeepSeek Harness on your phone by scanning a QR code, synced live with your computer.
 - **[dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar)** `★ 1.5k` · Open-source radar that continuously discovers and validates DeepSeek Harness plugins.
 - **[0xsline/awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness)** `★ 1.4k` · Curated list of DeepSeek Harness plugins, tools and infrastructure.
 - **[dsh-mobile-apk](https://github.com/kelai141/dsh-mobile-apk)** `★ 1.2k` · Android shell app with WebView UI and embedded Termux runtime to run DeepSeek Harness locally.
 - **[dsh-handbook](https://github.com/Electricitysheep/dsh-handbook)** `★ 1.1k` · Chinese and English handbook for DeepSeek Harness: install, plugins, tuning and multi-agent tests.
-- **[jingyun-dsh](https://github.com/jingyunstudio/jingyun-dsh)** `★ 939` · Desktop client on DeepSeek Harness that turns agents, skills and workflows into sellable products.
-- **[dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable)** `★ 923` · Workbench for DeepSeek Harness with a sidebar app drawer, dockable workspace and control room.
-- **[dsh-mobile](https://github.com/Clarklevis1995/dsh-mobile)** `★ 892` · Native Android and iOS client for DeepSeek Harness that connects through a WebSocket gateway plugin.
-- **[DSHBox](https://github.com/WSK-build/DSHBox)** `★ 884` · Runs DeepSeek Harness locally on Android phones and tablets.
-- **[DSH-X](https://github.com/yyh-001/DSH-X)** `★ 810` · Desktop launcher for DeepSeek Harness that manages instances, versions, plugins, MCP and skills.
-- **[Minke](https://github.com/lencx/Minke)** `★ 707` · Desktop app for DeepSeek Harness.
-- **[dsh-plugin-hub](https://github.com/dshplugin/dsh-plugin-hub)** `★ 603` · Community plugin market built into DeepSeek Harness, with over 10,000 curated plugins.
+- **[dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable)** `★ 924` · Workbench for DeepSeek Harness with a sidebar app drawer, dockable workspace and control room.
+- **[dsh-mobile](https://github.com/Clarklevis1995/dsh-mobile)** `★ 893` · Native Android and iOS client for DeepSeek Harness that connects through a WebSocket gateway plugin.
+- **[DSHBox](https://github.com/WSK-build/DSHBox)** `★ 887` · Runs DeepSeek Harness locally on Android phones and tablets.
+- **[jingyun-dsh](https://github.com/jingyunstudio/jingyun-dsh)** `★ 875` · Desktop client on DeepSeek Harness that turns agents, skills and workflows into sellable products.
+- **[DSH-X](https://github.com/yyh-001/DSH-X)** `★ 812` · Desktop launcher for DeepSeek Harness that manages instances, versions, plugins, MCP and skills.
+- **[Minke](https://github.com/lencx/Minke)** `★ 708` · Desktop app for DeepSeek Harness.
+- **[dsh-plugin-hub](https://github.com/dshplugin/dsh-plugin-hub)** `★ 604` · Community plugin market built into DeepSeek Harness, with over 10,000 curated plugins.
 - **[Dominic789654/awesome-deepseek-harness](https://github.com/Dominic789654/awesome-deepseek-harness)** `★ 462` · Curated list of plugins, skills, MCP servers, orchestrators and UIs for DeepSeek Harness.
-- **[dshfind](https://github.com/hikariming/dshfind)** `★ 421` · Learning material, plugin marketplace and best practices for DSH (DeepSeek Harness).
+- **[dshfind](https://github.com/hikariming/dshfind)** `★ 423` · Learning material, plugin marketplace and best practices for DSH (DeepSeek Harness).
 - **[dsh-plugin-upgrade-skill](https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill)** `★ 327` · Skill that helps DeepSeek Harness plugins upgrade automatically as DSH versions change.
 - **[dsh-find-plugin](https://github.com/awesome-dsh-plugin/dsh-find-plugin)** `★ 246` · Searches GitHub for DSH plugins by topic from inside the agent, ranked by stars.
 - **[beancookie/awesome-dsh-plugin](https://github.com/beancookie/awesome-dsh-plugin)** `★ 205` · Curated list of DeepSeek Harness (DSH) plugins.
 - **[Oh-My-DSH](https://github.com/like-study1/Oh-My-DSH)** `★ 104` · Community catalog of DeepSeek Harness plugins, synced automatically with the dsh-plugin ecosystem.
 - **[dsh-passwords](https://github.com/slywalker2006/dsh-passwords)** `★ 97` · Server gateway that turns DeepSeek Harness into a multi-tenant platform.
-- **[dsh-plugin-kit](https://github.com/hyzyn/dsh-plugin-kit)** `★ 75` · Plugin template and dev kit for the DeepSeek Harness Web GUI, as a pnpm monorepo.
-- **[deepseek-harness-brain](https://github.com/AgriciDaniel/deepseek-harness-brain)** `★ 20` · Evidence-gated second brain for understanding and porting the DeepSeek Harness architecture.
+- **[dsh-plugin-kit](https://github.com/hyzyn/dsh-plugin-kit)** `★ 76` · Plugin template and dev kit for the DeepSeek Harness Web GUI, as a pnpm monorepo.
+- **[deepseek-harness-brain](https://github.com/AgriciDaniel/deepseek-harness-brain)** `★ 21` · Evidence-gated second brain for understanding and porting the DeepSeek Harness architecture.
 
 ### Functional plugins
 
 - **[dsh-routing-suite](https://github.com/yjh051108/dsh-routing-suite)** `★ 7k` · DeepSeek Harness kit with a runtime injector and a task-aware reasoning router.
-- **[dsh-ops](https://github.com/T-Auto/dsh-ops)** `★ 6.3k` · DSH plugin with low-level operation tools that cut token use and task time.
-- **[dsh-context](https://github.com/bowenliang123/dsh-context)** `★ 5.8k` · DeepSeek Harness plugin for inspecting and managing context with a dashboard, browser and sidebar.
+- **[dsh-ops](https://github.com/T-Auto/dsh-ops)** `★ 6.4k` · DSH plugin with low-level operation tools that cut token use and task time.
+- **[dsh-context](https://github.com/bowenliang123/dsh-context)** `★ 5.6k` · DeepSeek Harness plugin for inspecting and managing context with a dashboard, browser and sidebar.
 - **[DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar)** `★ 5.5k` · Open sidebar base for DeepSeek Harness with file, terminal, chat, Git and subagent pages.
-- **[ds-harness-remote](https://github.com/liguobao/ds-harness-remote)** `★ 4.6k` · Remote P2P access to DeepSeek Harness, Codex and Claude Code workspaces from phone or web.
+- **[ds-harness-remote](https://github.com/liguobao/ds-harness-remote)** `★ 4.7k` · Remote P2P access to DeepSeek Harness, Codex and Claude Code workspaces from phone or web.
 - **[dsh-im](https://github.com/xmanrui/dsh-im)** `★ 4.1k` · Connects IM bots such as Feishu, WeChat, Slack, Telegram and Discord to DeepSeek Harness.
 - **[dsh-anchored-standard](https://github.com/xiaobright/dsh-anchored-standard)** `★ 3.7k` · DeepSeek Harness preset that bootstraps with minimal tools, then enables the full standard set.
 - **[dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams)** `★ 3.3k` · DeepSeek Harness plugin for agent teams with task assignment, parallel work and messaging.
@@ -412,36 +413,36 @@ DSH, where everything is a plugin, and the plugin world around it.
 - **[dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon)** `★ 1.3k` · DeepSeek Harness plugin for composable, view-based context with layered memory.
 - **[dsh-browser](https://github.com/omdsh-dev/dsh-browser)** `★ 1.2k` · Chrome sidebar extension that lets DeepSeek Harness operate your browser without vision.
 - **[dsh-genui](https://github.com/omdsh-dev/dsh-genui)** `★ 1.2k` · DeepSeek Harness plugin that renders interactive UI components inline in assistant replies.
-- **[dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit)** `★ 958` · Vision toolkit for text-only models in DeepSeek Harness, with image Q&A and screenshot-to-UI.
-- **[oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh)** `★ 901` · DeepSeek Harness plugin with workbenches for novels, short dramas, games and video commentary.
-- **[dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter)** `★ 843` · Cost tracking plugin for DeepSeek Harness covering sessions, models, tokens and budgets.
-- **[dsh-univer-office](https://github.com/dream-num/dsh-univer-office)** `★ 804` · DeepSeek Harness plugin that adds Univer spreadsheets, docs, slides and canvases.
-- **[anysearch-dsh](https://github.com/anysearch-team/anysearch-dsh)** `★ 716` · Web search provider and advanced search tools for DeepSeek Harness, powered by AnySearch.
-- **[clearai-dsh](https://github.com/Clearailhc/clearai-dsh)** `★ 704` · DeepSeek Harness plugin that turns evidence-checked research into a browsable domain ontology.
-- **[dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager)** `★ 674` · DeepSeek Harness plugin that loads and manages local agent skills.
+- **[dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit)** `★ 959` · Vision toolkit for text-only models in DeepSeek Harness, with image Q&A and screenshot-to-UI.
+- **[oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh)** `★ 904` · DeepSeek Harness plugin with workbenches for novels, short dramas, games and video commentary.
+- **[dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter)** `★ 852` · Cost tracking plugin for DeepSeek Harness covering sessions, models, tokens and budgets.
+- **[dsh-univer-office](https://github.com/dream-num/dsh-univer-office)** `★ 805` · DeepSeek Harness plugin that adds Univer spreadsheets, docs, slides and canvases.
+- **[anysearch-dsh](https://github.com/anysearch-team/anysearch-dsh)** `★ 705` · Web search provider and advanced search tools for DeepSeek Harness, powered by AnySearch.
+- **[dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager)** `★ 678` · DeepSeek Harness plugin that loads and manages local agent skills.
+- **[clearai-dsh](https://github.com/Clearailhc/clearai-dsh)** `★ 668` · DeepSeek Harness plugin that turns evidence-checked research into a browsable domain ontology.
 - **[dsh-at-file](https://github.com/FSMargoo/dsh-at-file)** `★ 578` · DeepSeek Harness plugin that adds Codex-style @file mentions to attach file paths to prompts.
-- **[dsh-commandcode-provider](https://github.com/Mars-Sea/dsh-commandcode-provider)** `★ 509` · DeepSeek Harness plugin that adds Command Code as a model provider.
+- **[dsh-commandcode-provider](https://github.com/Mars-Sea/dsh-commandcode-provider)** `★ 513` · DeepSeek Harness plugin that adds Command Code as a model provider.
 - **[dsh-ios](https://github.com/ZSeven-W/dsh-ios)** `★ 497` · DeepSeek Harness plugin with 22 tools to boot, build and drive an iOS Simulator or iPhone.
-- **[dsh-mattpocock-skills-deck](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck)** `★ 473` · DSH plugin that bundles the 27 engineering and productivity skills of mattpocock/skills.
-- **[dsh-archive-manager](https://github.com/MichengAI/dsh-archive-manager)** `★ 446` · DeepSeek Harness plugin to view, restore and manage archived sessions.
-- **[dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager)** `★ 445` · Backup and restore plugin for DeepSeek Harness that exports, imports and syncs configuration.
-- **[dsh-remote](https://github.com/flymysql/dsh-remote)** `★ 441` · DSH plugin for remote work: SSH into a machine, pick a workspace and work on it.
-- **[dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory)** `★ 422` · Cross-session memory plugin for DeepSeek Harness with a seven-layer SQLite store.
-- **[dsh-trading](https://github.com/zhu1090093659/dsh-trading)** `★ 394` · Agent-native trading terminal on DeepSeek Harness covering crypto, US, CN and HK markets.
+- **[dsh-mattpocock-skills-deck](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck)** `★ 476` · DSH plugin that bundles the 27 engineering and productivity skills of mattpocock/skills.
+- **[dsh-archive-manager](https://github.com/MichengAI/dsh-archive-manager)** `★ 449` · DeepSeek Harness plugin to view, restore and manage archived sessions.
+- **[dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager)** `★ 449` · Backup and restore plugin for DeepSeek Harness that exports, imports and syncs configuration.
+- **[dsh-remote](https://github.com/flymysql/dsh-remote)** `★ 448` · DSH plugin for remote work: SSH into a machine, pick a workspace and work on it.
+- **[dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory)** `★ 426` · Cross-session memory plugin for DeepSeek Harness with a seven-layer SQLite store.
+- **[dsh-trading](https://github.com/zhu1090093659/dsh-trading)** `★ 396` · Agent-native trading terminal on DeepSeek Harness covering crypto, US, CN and HK markets.
 - **[dsh-plugin-agent-workflow](https://github.com/xuanyuanzhifeng/dsh-plugin-agent-workflow)** `★ 346` · Agent workflow plugin for DeepSeek Harness.
-- **[dsh-chat-import](https://github.com/Nwflower/dsh-chat-import)** `★ 343` · DeepSeek Harness plugin that imports chat history from 25+ coding agents as resumable sessions.
-- **[DSH-taskboard](https://github.com/shengsheng90/DSH-taskboard)** `★ 329` · Taskboard plugin for DeepSeek Harness with SQLite projects and agent claim and review.
-- **[dsh-agency-agents](https://github.com/MichengAI/dsh-agency-agents)** `★ 314` · DeepSeek Harness plugin that adds 321 summonable expert agents.
-- **[deepseek-bot](https://github.com/rlaope/deepseek-bot)** `★ 300` · Agentic memory and message gateway for DeepSeek Harness.
+- **[dsh-chat-import](https://github.com/Nwflower/dsh-chat-import)** `★ 344` · DeepSeek Harness plugin that imports chat history from 25+ coding agents as resumable sessions.
+- **[dsh-agency-agents](https://github.com/MichengAI/dsh-agency-agents)** `★ 315` · DeepSeek Harness plugin that adds 321 summonable expert agents.
+- **[DSH-taskboard](https://github.com/shengsheng90/DSH-taskboard)** `★ 308` · Taskboard plugin for DeepSeek Harness with SQLite projects and agent claim and review.
+- **[deepseek-bot](https://github.com/rlaope/deepseek-bot)** `★ 302` · Agentic memory and message gateway for DeepSeek Harness.
 - **[dsh-reasoning-effort](https://github.com/HanaAyane/dsh-reasoning-effort)** `★ 294` · Codex-style model and reasoning-effort slider for DeepSeek Harness.
 - **[jev-dsh-decision](https://github.com/Devin-AXIS/jev-dsh-decision)** `★ 277` · Structured Jev decision plugin for agent harnesses, native to DeepSeek Harness.
-- **[dsh-bridge](https://github.com/wenbin-wb/dsh-bridge)** `★ 273` · DeepSeek Harness plugin for remote access via tunnels and WeChat, QQ, Feishu and Telegram bots.
-- **[dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue)** `★ 222` · DeepSeek Harness plugin that auto-sends a continue message after interruptions, with backoff.
+- **[dsh-bridge](https://github.com/wenbin-wb/dsh-bridge)** `★ 272` · DeepSeek Harness plugin for remote access via tunnels and WeChat, QQ, Feishu and Telegram bots.
+- **[dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue)** `★ 223` · DeepSeek Harness plugin that auto-sends a continue message after interruptions, with backoff.
 - **[dsh-oil-creator](https://github.com/oil-oil/dsh-oil-creator)** `★ 221` · DeepSeek Harness plugin with an AI-assisted local creator workbench.
-- **[dsh-jev-plugin](https://github.com/luobosibing2/dsh-jev-plugin)** `★ 218` · DeepSeek Harness plugin that adds a Jev decision layer through the Decisions API.
-- **[dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent)** `★ 161` · DeepSeek Harness plugin that connects to your database for conversational data analysis.
-- **[dsh-council](https://github.com/a1exsun/dsh-council)** `★ 158` · DeepSeek Harness plugin that runs a multi-model council with anonymous peer review.
-- **[dsh-agent-team](https://github.com/Contexera/dsh-agent-team)** `★ 135` · DeepSeek Harness plugin giving agents durable team members with their own memory, notes and skills.
+- **[dsh-jev-plugin](https://github.com/luobosibing2/dsh-jev-plugin)** `★ 202` · DeepSeek Harness plugin that adds a Jev decision layer through the Decisions API.
+- **[dsh-council](https://github.com/a1exsun/dsh-council)** `★ 159` · DeepSeek Harness plugin that runs a multi-model council with anonymous peer review.
+- **[dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent)** `★ 146` · DeepSeek Harness plugin that connects to your database for conversational data analysis.
+- **[dsh-agent-team](https://github.com/Contexera/dsh-agent-team)** `★ 137` · DeepSeek Harness plugin giving agents durable team members with their own memory, notes and skills.
 - **[hanai-investment-dsh](https://github.com/hancao97/hanai-investment-dsh)** `★ 130` · Local-first A-share research workbench plugin for DeepSeek Harness.
 - **[dsh-approval-gate](https://github.com/moon09300731/dsh-approval-gate)** `★ 116` · Approval gate for DeepSeek Harness that lets safe actions through and hands risky ones to a human.
 - **[dsh-plugins](https://github.com/KardDev/dsh-plugins)** `★ 65` · DeepSeek Harness plugins for English localization, HTML/SVG canvases and per-session cost tracking.
@@ -449,18 +450,18 @@ DSH, where everything is a plugin, and the plugin world around it.
 
 ### Skins, pets and fun
 
-- **[dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)** `★ 9.7k` · DSH plugin that brings Wallpaper Engine wallpapers into the DeepSeek Harness web interface.
+- **[dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)** `★ 9.9k` · DSH plugin that brings Wallpaper Engine wallpapers into the DeepSeek Harness web interface.
 - **[DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget)** `★ 7.6k` · Whale mascot widget for DeepSeek Harness that shows your DeepSeek account balance.
-- **[dsh-pet](https://github.com/PC2005-cloud/dsh-pet)** `★ 7.2k` · Animated transparent desktop pet for DeepSeek Harness that you can build from AI video.
+- **[dsh-pet](https://github.com/PC2005-cloud/dsh-pet)** `★ 7.3k` · Animated transparent desktop pet for DeepSeek Harness that you can build from AI video.
 - **[dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop)** `★ 3.5k` · DeepSeek Harness desktop pet ported to Windows, Linux and macOS, with extra interactions.
 - **[dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale)** `★ 3.2k` · Whale girl skin series for DeepSeek Harness.
 - **[dsh-tavern](https://github.com/flizzywine/dsh-tavern)** `★ 2k` · Tavern-style text game agent for DSH that imports SillyTavern character cards.
-- **[dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen)** `★ 916` · DeepSeek Harness plugin that adds an animated startup screen with light and dark themes.
-- **[dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)** `★ 848` · DeepSeek Harness theme that recreates the Claude Code Desktop look and feel.
+- **[dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen)** `★ 921` · DeepSeek Harness plugin that adds an animated startup screen with light and dark themes.
+- **[dsh-claude-style](https://github.com/Nwflower/dsh-claude-style)** `★ 860` · DeepSeek Harness theme that recreates the Claude Code Desktop look and feel.
 - **[dsh-meme](https://github.com/yyh-001/dsh-meme)** `★ 622` · Meme and sticker plugin for DeepSeek Harness with one-click sending and auto-learned images.
 - **[DSH-Transparent-UI-Plugin](https://github.com/WYH66666666/DSH-Transparent-UI-Plugin)** `★ 441` · Frosted-glass theme for the DeepSeek Harness web UI with adjustable blur and wallpapers.
 - **[dsh-boot-animation](https://github.com/NativeDog1/dsh-boot-animation)** `★ 438` · DeepSeek Harness plugin that plays a full-window intro video when a chat opens.
-- **[dsh-skin-market](https://github.com/kingOfSoySauce/dsh-skin-market)** `★ 359` · Skin market for DeepSeek Harness with 500+ skins, desktop pets and boot animations.
+- **[dsh-skin-market](https://github.com/kingOfSoySauce/dsh-skin-market)** `★ 361` · Skin market for DeepSeek Harness with 500+ skins, desktop pets and boot animations.
 
 <sub><a href="#contents">back to contents</a></sub>
 
@@ -473,53 +474,53 @@ Platforms that run many agents like an OS or a company.
 ### Agent operating systems
 
 - **[lobehub](https://github.com/lobehub/lobehub)** `★ 86.7k` · **Top pick.** Workspace that organizes your agents into 24/7 operations by hiring, scheduling and reporting.
-- **[LifeOS](https://github.com/danielmiessler/LifeOS)** `★ 20.9k` · AI harness for moving from your current state to your ideal state in life and work.
+- **[LifeOS](https://github.com/danielmiessler/LifeOS)** `★ 21k` · AI harness for moving from your current state to your ideal state in life and work.
 - **[qm](https://github.com/yc-software/qm)** `★ 16.6k` · Multiplayer agent harness for team work.
 - **[cloudflare-os](https://github.com/cloudflare/cloudflare-os)** `★ 12k` · Agent workspace on Cloudflare Workers for writing documents, building apps and running agents.
 - **[brigade](https://github.com/spinabot/brigade)** `★ 11.4k` · Crew of AI agents on an org chart that share one long-term memory and delegate to each other.
-- **[holaOS](https://github.com/holaboss-ai/holaOS)** `★ 11.3k` · Source-available agentic workspace that enterprises can make their own, with 100+ integrations.
+- **[holaOS](https://github.com/holaboss-ai/holaOS)** `★ 11.2k` · Source-available agentic workspace that enterprises can make their own, with 100+ integrations.
 - **[yao](https://github.com/YaoApp/yao)** `★ 8.4k` · Self-hosted workspace where agents run tasks on a shared board across devices.
 - **[Olares](https://github.com/beclab/Olares)** `★ 5.4k` · Open-source personal cloud OS for always-on agents.
 - **[magic](https://github.com/dtyq/magic)** `★ 5.1k` · All-in-one AI productivity platform combining a generalist agent, a workflow engine and chat.
-- **[compozy](https://github.com/compozy/compozy)** `★ 2.9k` · Operating system for AI agents that plugs in agent CLIs such as Claude Code, Codex and Gemini CLI.
+- **[compozy](https://github.com/compozy/compozy)** `★ 3k` · Operating system for AI agents that plugs in agent CLIs such as Claude Code, Codex and Gemini CLI.
 - **[OpenDAN-Personal-AI-OS](https://github.com/fiatrete/OpenDAN-Personal-AI-OS)** `★ 2.1k` · Open-source personal AI OS that consolidates various AI modules in one place.
 - **[core](https://github.com/RedPlanetHQ/core)** `★ 2k` · Personal AI operating system with agent memory and automations.
 - **[AIS-OS](https://github.com/nateherkai/AIS-OS)** `★ 2k` · AI operating system starter kit for Claude Code and Codex built from five skills.
 - **[routa](https://github.com/phodal/routa)** `★ 1.9k` · Platform that coordinates and governs many AI agents with shared specs and kanban boards.
-- **[Octopus-SI-OS](https://github.com/miuuyy/Octopus-SI-OS)** `★ 1.4k` · Rust runtime that executes agents with operating-system-style scheduling and computer use.
+- **[Octopus-SI-OS](https://github.com/miuuyy/Octopus-SI-OS)** `★ 1.5k` · Rust runtime that executes agents with operating-system-style scheduling and computer use.
 - **[Agentlas-OS](https://github.com/agentlas-ai/Agentlas-OS)** `★ 1.4k` · Local-first agent OS with a hub of specialist agents and a temporary orchestrator per task.
 - **[AgentVerse-OS](https://github.com/agentverse-os/AgentVerse-OS)** `★ 1.4k` · Personal cloud desktop on one server that hosts isolated agent workspaces behind Tailscale.
 - **[ryos](https://github.com/ryokun6/ryos)** `★ 1.3k` · Web desktop in classic Mac and Windows styles with a system-aware AI assistant named Ryo.
 - **[rome](https://github.com/rome-os/rome)** `★ 1.1k` · Agent OS for recursive agents, and an open-source alternative to Grok Bot and Meta's Muse.
-- **[mainplane](https://github.com/mainplane-ai/mainplane)** `★ 1k` · Self-hosted server that runs agents on your computers and reaches them through chat connectors.
+- **[mainplane](https://github.com/mainplane-ai/mainplane)** `★ 1.1k` · Self-hosted server that runs agents on your computers and reaches them through chat connectors.
 - **[pocket-server](https://github.com/yayasoumah/pocket-server)** `★ 845` · Mobile-first operating system for running and managing your own agents.
-- **[ANOLISA](https://github.com/agentic-os-org/ANOLISA)** `★ 704` · Linux agentic OS with runtime, security, observability and response compression.
+- **[ANOLISA](https://github.com/agentic-os-org/ANOLISA)** `★ 689` · Linux agentic OS with runtime, security, observability and response compression.
 - **[Herald-OS](https://github.com/iamlukethedev/Herald-OS)** `★ 679` · Agent-native operating system with Hermes Agent as the interface.
-- **[taOS](https://github.com/jaylfc/taOS)** `★ 621` · Self-hosted agent OS that keeps memory, chat, agents and files on your own hardware.
-- **[SearchOS](https://github.com/antins-labs/SearchOS)** `★ 421` · Schedules search agents as processes, the way an operating system schedules work.
-- **[mobius](https://github.com/nutshellai-tech/mobius)** `★ 210` · Self-evolving agent OS that connects a team's AI agents, devices and compute.
+- **[taOS](https://github.com/jaylfc/taOS)** `★ 625` · Self-hosted agent OS that keeps memory, chat, agents and files on your own hardware.
+- **[SearchOS](https://github.com/antins-labs/SearchOS)** `★ 407` · Schedules search agents as processes, the way an operating system schedules work.
 - **[oto-dock](https://github.com/OtoDock/oto-dock)** `★ 208` · Self-hosted platform for company AI agents built on Claude Code, Codex or local models.
+- **[mobius](https://github.com/nutshellai-tech/mobius)** `★ 203` · Self-evolving agent OS that connects a team's AI agents, devices and compute.
 - **[manor-ai](https://github.com/manor-os/manor-ai)** `★ 136` · Self-hosted AI agent workspace for small businesses with workflows, tools and your own keys.
-- **[nirvana-os-engine](https://github.com/gutomec/nirvana-os-engine)** `★ 91` · Engine for ready-to-run agentic operations for companies, squads and mind-clones.
+- **[nirvana-os-engine](https://github.com/gutomec/nirvana-os-engine)** `★ 92` · Engine for ready-to-run agentic operations for companies, squads and mind-clones.
 - **[infinity-os](https://github.com/starmynd-org/infinity-os)** `★ 12` · Self-hosted runtime for agent work and the one person it serves.
-- **[starmynd-starter](https://github.com/starmynd-org/starmynd-starter)** `★ 8` · Starter repo with an example workspace, tools and guides for new StarMynd operators.
-- **[starmynd-cli](https://github.com/starmynd-org/starmynd-cli)** `★ 4` · CLI to manage a StarMynd workspace from the terminal.
+- **[starmynd-starter](https://github.com/starmynd-org/starmynd-starter)** `★ 9` · Starter repo with an example workspace, tools and guides for new StarMynd operators.
+- **[starmynd-cli](https://github.com/starmynd-org/starmynd-cli)** `★ 5` · CLI to manage a StarMynd workspace from the terminal.
 
 ### Company OS and Paperclip
 
-- **[paperclip](https://github.com/paperclipai/paperclip)** `★ 122k` · **Top pick.** Orchestrate a whole company of agents with goals and budgets.
+- **[paperclip](https://github.com/paperclipai/paperclip)** `★ 122.2k` · **Top pick.** Orchestrate a whole company of agents with goals and budgets.
 - **[kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS)** `★ 20.9k` · Self-hostable company operating system that defines the company as code and runs AI agents.
 - **[hermes-paperclip-adapter](https://github.com/NousResearch/hermes-paperclip-adapter)** `★ 2.1k` · Paperclip adapter that runs Hermes Agent as a managed employee in a Paperclip company.
 - **[FounderOS](https://github.com/Bennettxai/FounderOS)** `★ 1.8k` · Open-source command center that runs a one-person company as AI-assisted departments.
 - **[awesome-paperclip](https://github.com/gsxdsm/awesome-paperclip)** `★ 1k` · Curated collection of Paperclip plugins.
-- **[xyne-spaces](https://github.com/juspay/xyne-spaces)** `★ 839` · Collaborative workspace where people and agents run an organization's work together.
-- **[zero-employee-company-book](https://github.com/AnthonyDavidAdams/zero-employee-company-book)** `★ 771` · Book on building an AI-run company with Paperclip, titled Headcount Zero.
-- **[paperclip-desktop](https://github.com/aronprins/paperclip-desktop)** `★ 606` · Unofficial Electron wrapper that bundles Paperclip as a desktop app.
+- **[xyne-spaces](https://github.com/juspay/xyne-spaces)** `★ 840` · Collaborative workspace where people and agents run an organization's work together.
+- **[zero-employee-company-book](https://github.com/AnthonyDavidAdams/zero-employee-company-book)** `★ 772` · Book on building an AI-run company with Paperclip, titled Headcount Zero.
+- **[paperclip-desktop](https://github.com/aronprins/paperclip-desktop)** `★ 607` · Unofficial Electron wrapper that bundles Paperclip as a desktop app.
 - **[clawcompany](https://github.com/Claw-Company/clawcompany)** `★ 490` · Open-source company OS with 38 roles, 6 templates and four-layer local memory.
-- **[beevibe](https://github.com/beevibe-ai/beevibe)** `★ 341` · Agent-native operating system for companies.
 - **[meridian-company-os](https://github.com/codejunkie99/meridian-company-os)** `★ 338` · Open-source company OS for running teams of humans and AI agents from one operational console.
-- **[infinite-brain-os](https://github.com/starmynd-org/infinite-brain-os)** `★ 322` · Git-backed operating system for running a business with AI agents, in plain Markdown and YAML.
-- **[personal-corp-os](https://github.com/serejaris/personal-corp-os)** `★ 249` · Skills and templates for Claude Code and Codex to run a one-person company with agents.
+- **[infinite-brain-os](https://github.com/starmynd-org/infinite-brain-os)** `★ 324` · Git-backed operating system for running a business with AI agents, in plain Markdown and YAML.
+- **[beevibe](https://github.com/beevibe-ai/beevibe)** `★ 317` · Agent-native operating system for companies.
+- **[personal-corp-os](https://github.com/serejaris/personal-corp-os)** `★ 250` · Skills and templates for Claude Code and Codex to run a one-person company with agents.
 - **[paperclip-company-playbook](https://github.com/aronprins/paperclip-company-playbook)** `★ 214` · Practical playbook for setting up an AI agent company in Paperclip.
 - **[company-os-starter-kit](https://github.com/Workflowsio/company-os-starter-kit)** `★ 108` · Claude Code kit for a company OS with a CLAUDE.md template, five GTM skills and safety hooks.
 - **[Sovereign-Founder-OS](https://github.com/IcantFind-a-username/Sovereign-Founder-OS)** `★ 105` · Local-first system for building an AI company, with data kept on your own machine.
@@ -541,7 +542,7 @@ Platforms that run many agents like an OS or a company.
 
 - **[OpenExecutive](https://github.com/ForeactLabs/OpenExecutive)** `★ 5.9k` · Virtual executive team: one executive persona backed by eight specialist agents.
 - **[roast-room](https://github.com/nateherkai/roast-room)** `★ 2.5k` · Seven AI advisors debate your business decisions.
-- **[ai-employees](https://github.com/markfulton/ai-employees)** `★ 969` · Scheduled AI employees covering 8 business roles with 60 routines on Claude Code.
+- **[ai-employees](https://github.com/markfulton/ai-employees)** `★ 970` · Scheduled AI employees covering 8 business roles with 60 routines on Claude Code.
 - **[cyber-ai-team](https://github.com/Hyper-AI-Lab/cyber-ai-team)** `★ 23` · Self-hosted AI company OS for solo founders with autonomous agents and owner-visible governance.
 
 <sub><a href="#contents">back to contents</a></sub>
@@ -556,20 +557,20 @@ Where you see what your agents do and step in.
 
 - **[builderz-labs/mission-control](https://github.com/builderz-labs/mission-control)** `★ 6.6k` · **Top pick.** Self-hosted control plane for agent fleets that dispatches tasks, reviews runs and tracks spend.
 - **[litellm-agent-control-plane](https://github.com/LiteLLM-Labs/litellm-agent-control-plane)** `★ 1.3k` · Single control plane to call agents such as OpenCode, Hermes, Cursor Agents API and DeepAgents.
-- **[MeisnerDan/mission-control](https://github.com/MeisnerDan/mission-control)** `★ 980` · Open-source task management and command center for delegating work to AI agents.
+- **[MeisnerDan/mission-control](https://github.com/MeisnerDan/mission-control)** `★ 981` · Open-source task management and command center for delegating work to AI agents.
 - **[opendash](https://github.com/davidondrej/opendash)** `★ 23` · Team dashboard for shared files where AI agents connect via skills to pull, push and collaborate.
 
 ### Cowork desktops
 
-- **[odysseus](https://github.com/odysseus-dev/odysseus)** `★ 96.4k` · **Top pick.** Self-hosted AI workspace for chat, agents, research, documents, email, notes and calendar.
+- **[odysseus](https://github.com/odysseus-dev/odysseus)** `★ 96.5k` · **Top pick.** Self-hosted AI workspace for chat, agents, research, documents, email, notes and calendar.
 - **[AionUi](https://github.com/iOfficeAI/AionUi)** `★ 34.9k` · **Top pick.** 24/7 cowork app for Claude Code, Codex, OpenClaw, Hermes and more.
 - **[mindshub](https://github.com/mindsdb/mindshub)** `★ 39.9k` · Agent workspace where open-source models and harnesses do knowledge work and coding for you.
-- **[openbot-hub/openbot](https://github.com/openbot-hub/openbot)** `★ 17k` · Desktop workspace where Codex, Claude and Grok run as persistent teammates with task queues.
+- **[openbot-hub/openbot](https://github.com/openbot-hub/openbot)** `★ 17.2k` · Desktop workspace where Codex, Claude and Grok run as persistent teammates with task queues.
 - **[ekko-studio](https://github.com/EKKOLearnAI/ekko-studio)** `★ 12k` · Local-first AI workspace for multi-agent chat, coding and visual workflows.
-- **[Orkas](https://github.com/Orkas-AI/Orkas)** `★ 7.4k` · Runs a local desktop team of agents coordinated by a Commander with projects and automations.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** `★ 6.6k` · Runs a local desktop team of agents coordinated by a Commander with projects and automations.
 - **[open-cowork](https://github.com/OpenCoworkAI/open-cowork)** `★ 2.3k` · Open-source agent desktop app for Windows and macOS with Claude Code, MCP tools and skills.
 - **[DEEIX-Chat](https://github.com/DEEIX-AI/DEEIX-Chat)** `★ 1.7k` · Enterprise AI workspace for model routing, multimodal chat, files, tools, billing and identity.
-- **[Meldwork](https://github.com/Ryder-Sun/Meldwork)** `★ 1.6k` · Local workspace where agents collaborate under scoped permissions and human approval.
+- **[Meldwork](https://github.com/Ryder-Sun/Meldwork)** `★ 1.5k` · Local workspace where agents collaborate under scoped permissions and human approval.
 
 ### Remote bridges
 
@@ -578,7 +579,7 @@ Where you see what your agents do and step in.
 - **[claude-code-telegram](https://github.com/overwirehq/claude-code-telegram)** `★ 2.8k` · Telegram bot that gives remote access to Claude Code projects.
 - **[Claude-Code-Remote](https://github.com/JessyTsui/Claude-Code-Remote)** `★ 1.3k` · Control Claude Code remotely by email, Discord or Telegram and get notified when tasks finish.
 - **[whatsapp-claude-plugin](https://github.com/Rich627/whatsapp-claude-plugin)** `★ 137` · Claude Code WhatsApp plugin with voice transcription and remote tool approval.
-- **[gajae-way](https://github.com/Yeachan-Heo/gajae-way)** `★ 75` · Gateway that hosts an operator-owned agent session with durable delivery over Discord and Telegram.
+- **[gajae-way](https://github.com/Yeachan-Heo/gajae-way)** `★ 74` · Gateway that hosts an operator-owned agent session with durable delivery over Discord and Telegram.
 - **[agent-action-notifier](https://github.com/Afloat16/agent-action-notifier)** `★ 2` · Sends email and desktop alerts when agents wait for human input and tracks requests in SQLite.
 
 ### Offices, pets and status lights
@@ -596,9 +597,9 @@ Where you see what your agents do and step in.
 - **[openpets](https://github.com/OpenPetsHQ/openpets)** `★ 1.5k` · Desktop pet platform that shows coding-agent activity through animated pets and a plugin SDK.
 - **[ping-island](https://github.com/erha19/ping-island)** `★ 1.2k` · Dynamic Island-style macOS command center for managing AI coding agents.
 - **[agentcraft](https://github.com/blendi-remade/agentcraft)** `★ 1k` · Manage real AI agents through a Minecraft interface.
-- **[my-virtual-office](https://github.com/eliautobot/my-virtual-office)** `★ 500` · Self-hosted 2D workspace where AI agents work in a virtual office you can manage.
+- **[my-virtual-office](https://github.com/eliautobot/my-virtual-office)** `★ 501` · Self-hosted 2D workspace where AI agents work in a virtual office you can manage.
 - **[robot-heads](https://github.com/fayazara/robot-heads)** `★ 498` · Animated 3D robot heads for React whose LED faces show what an agent is doing.
-- **[Claude-Office](https://github.com/W17ant/Claude-Office)** `★ 459` · Pixel art virtual office that shows AI agents working in real time via Claude Code hooks.
+- **[Claude-Office](https://github.com/W17ant/Claude-Office)** `★ 461` · Pixel art virtual office that shows AI agents working in real time via Claude Code hooks.
 - **[agent-office](https://github.com/harishkotra/agent-office)** `★ 447` · Watch AI agents walk to desks, collaborate, hire interns and assign each other tasks.
 - **[bagidea-office](https://github.com/bagidea/bagidea-office)** `★ 269` · Desktop-wallpaper office where Claude Code agents walk, work, delegate and hold meetings.
 - **[infomarchy](https://github.com/nixfred/infomarchy)** `★ 150` · Omarchy plugin that turns the wallpaper into a live information desk of running AI agents.
@@ -615,10 +616,10 @@ Talk to any model from browser, desktop or messenger.
 
 ### Self-hosted chat UIs
 
-- **[open-webui](https://github.com/open-webui/open-webui)** `★ 161.1k` · **Top pick.** User-friendly AI interface that supports Ollama and OpenAI-compatible APIs.
-- **[anything-llm](https://github.com/Mintplex-Labs/anything-llm)** `★ 69.2k` · **Top pick.** One private workspace for chats, documents, agents and local models.
+- **[open-webui](https://github.com/open-webui/open-webui)** `★ 161.2k` · **Top pick.** User-friendly AI interface that supports Ollama and OpenAI-compatible APIs.
+- **[anything-llm](https://github.com/Mintplex-Labs/anything-llm)** `★ 69.3k` · **Top pick.** One private workspace for chats, documents, agents and local models.
 - **[NextChat](https://github.com/ChatGPTNextWeb/NextChat)** `★ 89k` · Chat assistant app for GPT, Claude, Gemini and DeepSeek models on web and desktop.
-- **[LibreChat](https://github.com/LibreChat-AI/LibreChat)** `★ 48.2k` · Enhanced ChatGPT clone with agents, MCP, skills and many model providers.
+- **[LibreChat](https://github.com/LibreChat-AI/LibreChat)** `★ 48.3k` · Enhanced ChatGPT clone with agents, MCP, skills and many model providers.
 - **[ChuanhuChatGPT](https://github.com/GaiZhenbiao/ChuanhuChatGPT)** `★ 15.2k` · Web GUI for the ChatGPT API and many LLMs with agents, file Q&A and web search.
 - **[chat-ui](https://github.com/huggingface/chat-ui)** `★ 11.1k` · Open-source SvelteKit chat UI that powers HuggingChat.
 - **[ChatAny](https://github.com/ChatAnyTeam/ChatAny)** `★ 6.5k` · One-click deployable web interface to ChatGPT and other AI web services.
@@ -628,7 +629,7 @@ Talk to any model from browser, desktop or messenger.
 
 ### Desktop and mobile clients
 
-- **[cherry-studio](https://github.com/CherryHQ/cherry-studio)** `★ 54.4k` · **Top pick.** Desktop AI studio with chat, autonomous agents, 300+ assistants and access to many LLMs.
+- **[cherry-studio](https://github.com/CherryHQ/cherry-studio)** `★ 54.5k` · **Top pick.** Desktop AI studio with chat, autonomous agents, 300+ assistants and access to many LLMs.
 - **[ChatGPT](https://github.com/lencx/ChatGPT)** `★ 54.7k` · Desktop application for ChatGPT on Mac, Windows and Linux.
 - **[aidea](https://github.com/mylxsw/aidea)** `★ 6.9k` · Flutter app that brings mainstream language and image generation models into one client.
 - **[Everywhere](https://github.com/Sylinko/Everywhere)** `★ 6.4k` · Desktop AI assistant that sees the current app and uses multiple LLMs and MCP tools.
@@ -639,9 +640,9 @@ Talk to any model from browser, desktop or messenger.
 - **[desktop](https://github.com/open-webui/desktop)** `★ 3.4k` · Open WebUI packaged as a desktop app.
 - **[py-gpt](https://github.com/szczyglis-dev/py-gpt)** `★ 2.1k` · Desktop app for chatting with many LLM providers, with agents, MCP, RAG and voice.
 - **[snippai](https://github.com/xyTom/snippai)** `★ 2k` · Snipping tool that lets you capture anything on screen and have AI solve it.
-- **[askimo](https://github.com/askimo-ai/askimo)** `★ 646` · AI desktop app for chat, RAG, skills, MCP tools and agents across many LLMs.
+- **[askimo](https://github.com/askimo-ai/askimo)** `★ 649` · AI desktop app for chat, RAG, skills, MCP tools and agents across many LLMs.
 - **[os-clovy](https://github.com/open-software-network/os-clovy)** `★ 358` · Mac workspace for private local-model chat, dictation, meeting notes and a local agent.
-- **[anythingllm-mobile](https://github.com/Mintplex-Labs/anythingllm-mobile)** `★ 226` · Mobile app for local-first AI chat and agents, running on the phone.
+- **[anythingllm-mobile](https://github.com/Mintplex-Labs/anythingllm-mobile)** `★ 227` · Mobile app for local-first AI chat and agents, running on the phone.
 - **[BANG404/openagent](https://github.com/BANG404/openagent)** `★ 11` · Desktop chat client that runs multiple agents, with MCP support, on Tauri and SvelteKit.
 
 ### Browser and app add-ons
@@ -651,11 +652,11 @@ Talk to any model from browser, desktop or messenger.
 - **[jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis)** `★ 8.7k` · Chat assistant where Jev reads the conversation, judges intent and risk, and drafts replies.
 - **[chatgpt-chrome-extension](https://github.com/gragland/chatgpt-chrome-extension)** `★ 3k` · Chrome extension that brings ChatGPT into every text box on the web.
 - **[word-GPT-Plus](https://github.com/Kuingsmile/word-GPT-Plus)** `★ 1.4k` · Word add-in that brings AI and agents into Microsoft Word.
-- **[ai-newtab](https://github.com/ThariqS/ai-newtab)** `★ 918` · Browser new-tab page that Claude generates daily from your browsing history.
+- **[ai-newtab](https://github.com/ThariqS/ai-newtab)** `★ 919` · Browser new-tab page that Claude generates daily from your browsing history.
 - **[chatgpt-raycast](https://github.com/abielzulio/chatgpt-raycast)** `★ 611` · Raycast extension for chatting with ChatGPT.
 - **[Raycast-PromptLab](https://github.com/SKaplanOfficial/Raycast-PromptLab)** `★ 324` · Raycast extension for creating context-aware AI commands with placeholders and action scripts.
 - **[ollama-reply](https://github.com/jose-donato/ollama-reply)** `★ 250` · Browser extension that drafts social media replies with a local Ollama model.
-- **[omarchy-omapilot](https://github.com/spencerbull/omarchy-omapilot)** `★ 129` · Omarchy Quattro bar widget and capture overlay for asking an AI harness about your desktop.
+- **[omarchy-omapilot](https://github.com/spencerbull/omarchy-omapilot)** `★ 130` · Omarchy Quattro bar widget and capture overlay for asking an AI harness about your desktop.
 - **[OpenAI-VoiceAttack-Plugin](https://github.com/SemlerPDX/OpenAI-VoiceAttack-Plugin)** `★ 49` · VoiceAttack plugin that connects voice commands to the OpenAI API.
 - **[SuperBrowser](https://github.com/PandyaJeet/SuperBrowser)** `★ 22` · Browsing platform that unifies search engines, AI tools and community insights in one interface.
 - **[fix-gemini-parser](https://github.com/kangjoseph90/fix-gemini-parser)** `★ 4` · Fixes inline Markdown and LaTeX rendering in Google Gemini, including while responses stream.
@@ -706,8 +707,8 @@ Your OS does not end at the screen.
 - **[MentraOS](https://github.com/Mentra-Community/MentraOS)** `★ 2.5k` · Open OS for smart glasses.
 - **[HealthGPT](https://github.com/StanfordBDHG/HealthGPT)** `★ 2k` · Query your Apple Health data with natural language.
 - **[OpenSourceSmartGlasses](https://github.com/Mentra-Community/OpenSourceSmartGlasses)** `★ 1.3k` · Open-source smart glasses meant to be wearable all day and extendable by makers.
-- **[OpenVision](https://github.com/rayl15/OpenVision)** `★ 259` · iOS app that connects Meta Ray-Ban smart glasses to AI through five backends.
-- **[straff2002/OpenGlasses](https://github.com/straff2002/OpenGlasses)** `★ 149` · Adds model choice, agentic features and guidance to Meta Ray-Ban and Oakley glasses.
+- **[OpenVision](https://github.com/rayl15/OpenVision)** `★ 261` · iOS app that connects Meta Ray-Ban smart glasses to AI through five backends.
+- **[straff2002/OpenGlasses](https://github.com/straff2002/OpenGlasses)** `★ 150` · Adds model choice, agentic features and guidance to Meta Ray-Ban and Oakley glasses.
 - **[0xaiwhisperer/OpenGlasses](https://github.com/0xaiwhisperer/OpenGlasses)** `★ 136` · 3D-printable smart glasses built on a Raspberry Pi Zero 2 W that connect to cloud LLMs.
 - **[glasses-ai](https://github.com/ghsaboias/glasses-ai)** `★ 49` · Real-time object detection on Meta Ray-Ban glasses streams using YOLOv8 Nano.
 
@@ -717,7 +718,7 @@ Your OS does not end at the screen.
 - **[muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk)** `★ 3.2k` · SDKs and firmware to build ESP32 and Raspberry Pi gadgets that connect to Meta's Muse.
 - **[claude-desktop-buddy](https://github.com/anthropics/claude-desktop-buddy)** `★ 2.7k` · Reference and example for the Bluetooth API for makers in Claude Cowork and Claude Code Desktop.
 - **[ElatoAI](https://github.com/akdeb/ElatoAI)** `★ 2.1k` · Realtime voice AI for ESP32 microcontrollers with over 100 models, built for AI companions.
-- **[AgentDeck](https://github.com/puritysb/AgentDeck)** `★ 312` · Local dashboards and physical controls for AI coding agents, from 3D aquariums to Stream Deck.
+- **[AgentDeck](https://github.com/puritysb/AgentDeck)** `★ 313` · Local dashboards and physical controls for AI coding agents, from 3D aquariums to Stream Deck.
 - **[HyperVibe](https://github.com/machinarii/HyperVibe)** `★ 243` · Lets you vibe-code one-handed with an Apple TV remote and custom buttons and gestures.
 - **[opencharm](https://github.com/opencharm-labs/opencharm)** `★ 26` · ESP32 companion with a face, a voice and one key for your AI agent.
 - **[odd-retro-muse](https://github.com/rbrown101010/odd-retro-muse)** `★ 3` · Pocket Muse interface for the ModRetro Chromatic handheld, with a Mac app and OpenAI transcription.
@@ -726,15 +727,15 @@ Your OS does not end at the screen.
 
 - **[ob-f/OpenBot](https://github.com/ob-f/OpenBot)** `★ 3.9k` · Uses smartphones as the brains of low-cost robots, including a small electric vehicle.
 - **[PhyAgentOS-core](https://github.com/PhyAgentOS/PhyAgentOS-core)** `★ 3k` · Recursively self-improving operating system for physical, embodied agents.
-- **[lampOS](https://github.com/autonomous-ai/lampOS)** `★ 612` · Open-source operating system for physical AI.
-- **[Anima](https://github.com/Fullive-AI/Anima)** `★ 588` · Open-source agent operating system that makes hardware intelligent.
+- **[physical-ai](https://github.com/autonomous-ai/physical-ai)** `★ 613` · Runs an operating system that gives AI agents cameras, microphones, voice and a physical body.
+- **[Anima](https://github.com/Fullive-AI/Anima)** `★ 534` · Open-source agent operating system that makes hardware intelligent.
 - **[HoloAgent](https://github.com/HorizonRobotics/HoloAgent)** `★ 441` · Provides an agentic system for robots with perception, mapping, mobility and user interaction.
 
 <sub><a href="#contents">back to contents</a></sub>
 
 ## The Wellux awesome family
 
-Every list comes from the same 7,513 starred repos, sorted by the job they do. Each repo has exactly one home.
+Every list comes from the same 7,514 starred repos, sorted by the job they do. Each repo has exactly one home.
 
 | List | What is inside | Repos |
 |:---|:---|---:|
@@ -746,7 +747,7 @@ Every list comes from the same 7,513 starred repos, sorted by the job they do. E
 | **[awesome-agent-engineering](https://github.com/Wellux/awesome-agent-engineering)** | Frameworks, multi-agent systems, workflows, voice agents, guardrails, evals and the courses to build them. | 430 |
 | **[awesome-ai-models](https://github.com/Wellux/awesome-ai-models)** | Run, route, train and study AI models: local inference, gateways, open models, decision models, vision and robotics. | 634 |
 | **[awesome-ai-creator-stack](https://github.com/Wellux/awesome-ai-creator-stack)** | Open-source AI tools and agent skills for creators: voice, video, motion, images, 3D, design, slides and writing. | 476 |
-| **[awesome-ai-at-work](https://github.com/Wellux/awesome-ai-at-work)** | AI agents, apps and skills for real work: research, finance, marketing, sales, office, data, careers and industries. | 241 |
+| **[awesome-ai-at-work](https://github.com/Wellux/awesome-ai-at-work)** | AI agents, apps and skills for real work: research, finance, marketing, sales, office, data, careers and industries. | 240 |
 
 **All nine lists on one map, with the AI OS Rating per category:** [Wellux Starred Repos](https://github.com/Wellux/wellux-starred).
 
@@ -758,7 +759,7 @@ Every list comes from the same 7,513 starred repos, sorted by the job they do. E
 4. Inside a section: top picks first, then by stars.
 5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
-Star counts as of 2026-12-15. 10 archived repos are left out.
+Star counts as of 2026-12-16. 10 archived repos are left out.
 
 ## Contribute
 
